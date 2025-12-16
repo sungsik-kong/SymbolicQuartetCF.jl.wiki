@@ -32,5 +32,5 @@ julia> aloha()
                    Hawai'i-Five-O  
 ```
 
-If you see the Hawai'ian "shaka" hand gesture, relax and take it easy, because your `SymbolicQuartetCF.jl` is installed correctly.
+If you see the Hawai'ian "shaka" hand gesture, relax and take it easy, because your `symCF` is installed correctly.
 
