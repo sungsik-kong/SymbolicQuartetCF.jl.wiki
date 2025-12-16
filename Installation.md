@@ -8,7 +8,7 @@ julia> using Pkg; Pkg.add("SymbolicQuartetCF.jl")
 
 To make sure the package is installed correctly, try the following:
 ```
-julia> using SymbolicQuartetNetworkCoal
+julia> using SymbolicQuartetCF
 
 julia> aloha()
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⣴⠂⢀⡀⠀⢀⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
