@@ -25,19 +25,19 @@ under the **network multispecies coalescent**.
 
 ***
 
-**`export_symbolic_format`**
+## **`export_symbolic_format`**
 
 ***
 
-**`export_csv`**
+## **`export_csv`**
 
 ***
 
-**`make_edge_label`**
+## **`make_edge_label`**
 
 ***
 
-**`read_topology_rand`**
+## **`read_topology_rand`**
 
     read_topology_rand(net; 
                         scaleparameter::Float64=1.0, 
