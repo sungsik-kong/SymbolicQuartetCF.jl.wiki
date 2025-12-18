@@ -9,7 +9,7 @@ This is the main function of **symCF**. This function iterates over *all* quarte
 generates the symbolic and numerical formulas that compute **expected quartet concordance factors (CFs)** 
 under the **network multispecies coalescent**.
 
-### Mandatory argument
+#### Mandatory argument
 - `net::HybridNetwork`  
   A rooted/unrooted phylogenetic network (parsed in *HybridNetwork* object) with all parameters (edge lengths and inheritance probabilities).
 
