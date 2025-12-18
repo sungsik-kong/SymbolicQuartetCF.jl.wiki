@@ -63,13 +63,14 @@ that are suitable for testing or downstream processing, but not meant to represe
 - The other incoming edge is assigned the complementary probability: `1 - gamma`. Values are rounded to the specified number of decimalpoints.
 
 #### Mandatory Argument
-- `net` A PhyloNetworks.HybridNetwork object or a Newick/Extended Newick string.
+- `net` 
+  A PhyloNetworks.HybridNetwork object or a Newick/Extended Newick string.
 
 #### Keyword Arguments
 - `scaleparameter::Float64=1.0`
-   Multiplier applied to generated edge lengths.
+  Multiplier applied to generated edge lengths.
 - `decimalpoints::Integer=dpoints`
-   Number of decimal places for rounding (defaults to global dpoints).
+  Number of decimal places for rounding (defaults to global dpoints).
 
 ## Returns
 - A `PhyloNetworks.HybridNetwork` object with randomized edge lengths and inheritance probabilities.
