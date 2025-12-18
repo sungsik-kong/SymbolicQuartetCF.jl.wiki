@@ -39,4 +39,39 @@ under the **network multispecies coalescent**.
 
 **`read_topology_rand`**
 
+    read_topology_rand(net; 
+                        scaleparameter::Float64=1.0, 
+                        decimalpoints::Integer=dpoints)
 
+Assigns randomized edge lengths and inheritance probabilities to a phylogenetic network.
+
+#### Description
+The input can be provided either as:
+- a `PhyloNetworks.HybridNetwork` object, or
+- a Newick/Extended Newick string (which will be imported into a `PhyloNetworks.HybridNetwork`).
+
+The function assumes a **binary network** and produces a **non-ultrametric network** with dummy parameters
+that are suitable for testing or downstream processing, but not meant to represent realistic biological values.
+
+##### Edge lengths
+- Each edge length is assigned as: `round(scaleparameter * rand(), digits=decimalpoints)`
+- By default, all edge lengths < scaleparameter.
+
+#### Inheritance probabilities (gamma values)
+- For each hybrid node, two incoming edges are expected.
+- One edge is assigned a gamma value sampled uniformly from: `Uniform(1/nedge, 0.499)` where nedge is the number of edges in the network.
+- The other incoming edge is assigned the complementary probability: `1 - gamma`. Values are rounded to the specified number of decimalpoints.
+
+#### Mandatory Argument
+- `net` A PhyloNetworks.HybridNetwork object or a Newick/Extended Newick string.
+
+#### Keyword Arguments
+- `scaleparameter::Float64=1.0` Multiplier applied to generated edge lengths.
+- `decimalpoints::Integer=dpoints` Number of decimal places for rounding (defaults to global dpoints).
+
+## Returns
+- A `PhyloNetworks.HybridNetwork` object with randomized edge lengths and inheritance probabilities.
+
+## Notes
+- This function will throw an error if any hybrid node does not have exactly two incoming edges.
+- The parameters generated are arbitrary placeholders and should not be interpreted as biologically realistic.
