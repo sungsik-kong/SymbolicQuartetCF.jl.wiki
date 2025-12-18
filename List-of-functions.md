@@ -72,9 +72,9 @@ that are suitable for testing or downstream processing, but not meant to represe
 - `decimalpoints::Integer=dpoints`
   Number of decimal places for rounding (defaults to global dpoints).
 
-## Returns
+#### Returns
 - A `PhyloNetworks.HybridNetwork` object with randomized edge lengths and inheritance probabilities.
 
-## Notes
+#### Notes
 - This function will throw an error if any hybrid node does not have exactly two incoming edges.
 - The parameters generated are arbitrary placeholders and should not be interpreted as biologically realistic.
