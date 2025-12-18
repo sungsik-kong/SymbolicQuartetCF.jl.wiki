@@ -1,4 +1,4 @@
-**`network_expectedCF_formulas`**
+## **`network_expectedCF_formulas`**
 
     network_expectedCF_formulas(net::HybridNetwork;
                                 showprogressbar=false,
