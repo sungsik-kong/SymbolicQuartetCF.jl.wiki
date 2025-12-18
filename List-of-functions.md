@@ -1,4 +1,3 @@
----
 ## **`network_expectedCF_formulas`**
 
     network_expectedCF_formulas(net::HybridNetwork;
@@ -24,7 +23,6 @@ under the **network multispecies coalescent**.
 - `symbolic::Bool=false`  
   Returns numerical expressions for each CF. If `true`, returns symbolic expressions.  
 
----
 ***
 
 ## **`export_symbolic_format`**
