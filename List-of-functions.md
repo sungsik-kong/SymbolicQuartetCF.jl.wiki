@@ -27,14 +27,58 @@ under the **network multispecies coalescent**.
 
 ## **`export_symbolic_format`**
 
+    function export_symbolic_format(net, df;
+                                    inheritancecorrelation=0.0::Float64,
+                                    filename="symCF_output"::String,
+                                    csv=true::Bool,
+                                    macaulay2=false::Bool,
+                                    matlab=false::Bool,
+                                    multigraded=false::Bool,
+                                    singular=false::Bool
+                                    )
+
+#### Description
+- Print symbolic CFs to csv file. (default)
+- Format symbolic CF formulas for use in Macaulay2, Singular, and Matlab when 
+        Booleans `macaulay2`, `matlab`, and/or `singular` are true.  When
+        `multigraded` is true,additional Macaulay2 code for implicitization 
+        using the MultigradedImplicitization package in Macaulay2 is written.
 ***
 
 ## **`export_csv`**
+    function export_csv(df; 
+                        filename="symCF_output"::String)
 
+# Description
+- Print symbolic CFs to csv file. 
 ***
 
 ## **`make_edge_label`**
+    make_edge_label(net::HybridNetwork; 
+                    showTerminalEdgeLabels::Bool=false)
 
+Generates a dataframe mapping edge numbers to their symbolic labels.
+
+#### Description
+This function creates labels for the edges of a `HybridNetwork` in the format `"te"`, where `e` is a number associated this that edge.  
+By default, labels are only assigned to **non-terminal edges** (i.e., edges that do not end at leaf nodes).  
+The dataframe returned is used as input for PhyloPlots' option `edgelabel=`. 
+Setting `showTerminalEdgeLabels=true` includes labels for terminal edges as well.
+This function is only used for pretty plotting of the network with PhyloPlots.
+
+#### Mandatory Argument
+- `net`: A `HybridNetwork` object.
+
+#### Keyword Argument
+- `showAllEdgeLabels`: A boolean flag (default = `false`).  
+   - `false`: Excludes terminal edges, hybrid edges with one leaf descendant, 
+                and terminal edges with parent the root.  
+   - `true`: Includes all edges.  
+
+#### Returns
+- A `DataFrame` with columns:
+  - `number`: Edge numbers.
+  - `label`: Corresponding symbolic labels (`"t1, γ = g1"`).
 ***
 
 ## **`read_topology_rand`**
