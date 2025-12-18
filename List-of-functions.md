@@ -13,7 +13,7 @@ under the **network multispecies coalescent**.
 - `net::HybridNetwork`  
   A rooted/unrooted phylogenetic network (parsed in *HybridNetwork* object) with all parameters (edge lengths and inheritance probabilities).
 
-### Keyword Arguments
+#### Keyword Arguments
 - `showprogressbar::Bool=false`  
   Whether to print progress while computing CFs.
 
