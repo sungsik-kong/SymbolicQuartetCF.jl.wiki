@@ -2,5 +2,5 @@
 * [Installation](Installation)
 * [Quick start](Quick-start)
 * [Usage](Usage)
-* [List-of-functions](List-of-functions)
+* [List of functions](List-of-functions)
 * [References](References)
