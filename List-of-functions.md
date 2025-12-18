@@ -57,7 +57,7 @@ that are suitable for testing or downstream processing, but not meant to represe
 - Each edge length is assigned as: `round(scaleparameter * rand(), digits=decimalpoints)`
 - By default, all edge lengths < scaleparameter.
 
-#### Inheritance probabilities (gamma values)
+##### Inheritance probabilities (gamma values)
 - For each hybrid node, two incoming edges are expected.
 - One edge is assigned a gamma value sampled uniformly from: `Uniform(1/nedge, 0.499)` where nedge is the number of edges in the network.
 - The other incoming edge is assigned the complementary probability: `1 - gamma`. Values are rounded to the specified number of decimalpoints.
