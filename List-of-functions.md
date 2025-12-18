@@ -1,19 +1,19 @@
 **`network_expectedCF_formulas`**
 
     network_expectedCF_formulas(net::HybridNetwork;
-        showprogressbar=false,
-        inheritancecorrelation=0,
-        symbolic=false)
+                                showprogressbar=false,
+                                inheritancecorrelation=0,
+                                symbolic=false)
 
 This is the main function of **symCF**. This function iterates over *all* quartets of taxa in `net` and
 generates the symbolic and numerical formulas that compute **expected quartet concordance factors (CFs)** 
 under the **network multispecies coalescent**.
 
-# Mandatory argument
+### Mandatory argument
 - `net::HybridNetwork`  
   A rooted/unrooted phylogenetic network (parsed in *HybridNetwork* object) with all parameters (edge lengths and inheritance probabilities).
 
-# Keyword Arguments
+### Keyword Arguments
 - `showprogressbar::Bool=false`  
   Whether to print progress while computing CFs.
 
