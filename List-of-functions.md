@@ -66,8 +66,10 @@ that are suitable for testing or downstream processing, but not meant to represe
 - `net` A PhyloNetworks.HybridNetwork object or a Newick/Extended Newick string.
 
 #### Keyword Arguments
-- `scaleparameter::Float64=1.0` Multiplier applied to generated edge lengths.
-- `decimalpoints::Integer=dpoints` Number of decimal places for rounding (defaults to global dpoints).
+- `scaleparameter::Float64=1.0`
+   Multiplier applied to generated edge lengths.
+- `decimalpoints::Integer=dpoints`
+   Number of decimal places for rounding (defaults to global dpoints).
 
 ## Returns
 - A `PhyloNetworks.HybridNetwork` object with randomized edge lengths and inheritance probabilities.
