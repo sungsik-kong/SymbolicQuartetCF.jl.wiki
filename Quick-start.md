@@ -1,4 +1,4 @@
-Once you have the package installed, you need your network in Newick or Extended Newick format. If you want to verify that your extended Newick format is correct for a more complex network, we recommend using[Phylosketch](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/phylosketch/).
+Once you have the package installed, you need your network in Newick or Extended Newick format. If you want to verify that your extended Newick format is correct for a more complex network, we recommend using [Phylosketch](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/phylosketch/).
 
 ## Input and output
   - **Input**: A tree/network topology (with four or more taxa) in Newick/extended Newick format, respectively, with or without parameters (edge lengths and inheritance probabilities) specified.
