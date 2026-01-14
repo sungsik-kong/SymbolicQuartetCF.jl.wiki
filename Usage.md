@@ -3,7 +3,7 @@
 Finally, the dataframe that contains all split and either numerical or symbolic equations can be reformatted for subsequent analysis using different programs. The `export_symbolic_format()` function takes the input network and the formula dataframe as input and can export them into a `csv` file or reformat them for use in `Macaulay2`, `SINGULAR`, and `Matlab`. For example,
 
 ```@julia
-julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay=true, multigraded=false, matlab=true, csv=false)
+julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, csv=false)
 ```
 
 will create two new files in the working folder: `sqnc_output_macaulay.m2` and `sqnc_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided; otherwise, it will assume the `inheritancecorrelation=0` by default. Below shows a peek of the `Macaulay2` output file:
