@@ -9,7 +9,7 @@ Once you have the package installed, you need your network in Newick or Extended
 
 All parameters in the input network must be specified. If necessary, the function `readTopologyrand()` can import an (extended) Newick string and assign randomized edge lengths and inheritance probabilities. This is especially useful when the goal is to generate symbolic formulas from an arbitrary network topology. See the example below:
 ```@julia
-julia> net=readTopologyrand("(((((b,c),((d,e))#H6))#H2,#H2),(a,#H6));")
+julia> net=read_topology_rand("(((((b,c),((d,e))#H6))#H2,#H2),(a,#H6));")
 PhyloNetworks.HybridNetwork, Rooted Network
 14 edges
 13 nodes: 5 tips, 2 hybrid nodes, 6 internal tree nodes.
