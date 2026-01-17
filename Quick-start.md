@@ -116,4 +116,4 @@ julia> plot(net,edgelabel=el)
 ```
 
 Then we see:
-![Alt text](https://github.com/sungsik-kong/SymbolicQuartetNetworkCoal.jl/blob/4e7c13ed2a3bea21b8e0bf5385a9a892e12b83fe/plot.png)
+![Alt text](https://github.com/sungsik-kong/SymbolicQuartetCF.jl/PlotExample.png)
