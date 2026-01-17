@@ -96,20 +96,20 @@ data: [0.8374135700836132, 0.08129321495819346, 0.08129321495819346]], ["a", "b"
 Since the symbolic names were chosen internally, it is difficult to know which edge name (e.g., t_{1}) corresponds to which edge in the input network. By combining the function `makeEdgeLabel` and the Julia package `PhyloPlots`, we can visualize the edge names on a topology. Setting an optional argument `showTerminalEdgeLabels=false` does not label terminal edges since they are not used for CF computation. An example workflow is demonstrated below.
 
 ```@julia
-julia> el=makeEdgeLabel(net, showAllEdgeLabels=false)
+julia> el=make_edge_label(net, showAllEdgeLabels=false)
 9×2 DataFrame
  Row │ number  label  
      │ Int64   String 
 ─────┼────────────────
-   1 │      3  t_{3}
-   2 │      6  t_{6}
-   3 │      7  t_{7}
-   4 │      8  t_{8}
-   5 │      9  t_{9}
-   6 │     10  t_{10}
-   7 │     11  t_{11}
-   8 │     13  t_{13}
-   9 │     14  t_{14}
+   1 │      3  t3
+   2 │      6  t6
+   3 │      7  t7, γ = g1
+   4 │      8  t8
+   5 │      9  t9, γ = g2
+   6 │     10  t10, 1-γ = 1 - g2
+   7 │     11  t11
+   8 │     13  t13, 1-γ = 1 - g1
+   9 │     14  t14
 
 julia> using PhyloPlots
 julia> plot(net,edgelabel=el)
