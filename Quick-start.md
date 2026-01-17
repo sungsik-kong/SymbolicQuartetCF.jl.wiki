@@ -115,5 +115,6 @@ julia> using PhyloPlots
 julia> plot(net,edgelabel=el)
 ```
 
-Then we see:
-![Alt text](https://github.com/sungsik-kong/SymbolicQuartetCF.jl/PlotExample.png)
+
+<img width="964" height="896" alt="PlotExample" src="https://github.com/user-attachments/assets/fb8ef4bd-28e0-4211-b4db-4c34ad401fa3" />
+
