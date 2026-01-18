@@ -6,7 +6,7 @@ Finally, the dataframe containing all splits and either numerical or symbolic eq
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, csv=false)
 ```
 
-will create two new files in the working folder: `sqnc_output_macaulay.m2` and `sqnc_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided; otherwise, it will assume the `inheritancecorrelation=0` by default. Below shows a peek of the `Macaulay2` output file:
+will create two new files in the working folder: `symCF_output_macaulay2.m2` and `symCF_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided; otherwise, it will assume the `inheritancecorrelation=0` by default. Below shows a peek of the `Macaulay2` output file:
 
 ```
 R = QQ[R1,R2,X10,X11,X13,X14,X3,X6,X7,X8,X9,C_1..C_15]
@@ -21,7 +21,7 @@ I = ideal(
 
 On your terminal (if you have Macaulay2 installed), you can run the `.m2` output using a line similar to the one below. This computes the kernel $I$ of our CF parametrization and outputs the dimension of $I$ (which is the dimension of the variety defined by our CF parametrization). 
 ```
-m2 < sqnc_output_macaulay.m2 > out.txt
+m2 < symCF_output_macaulay2.m2 > out.txt
 ```
 This will give the output (depending on how it was run):
 ```
@@ -49,7 +49,7 @@ o5 :  Ideal of S
 i6 : dim J
 o6 =  3
 ```
-The computation above uses Gröbner basis methods and may take a very long time to complete as the number of CFs increases. To get the dimension of the variety defined by our parametrization without computing the kernel of the map, we may use numerical methods described in [1]. This method is specialized to our problem and is what the MATLAB output `sqnc_output_matlab.m` does. One can run the MATLAB script in MATLAB (with the Symbolic Math Toolbox installed). This gives a faster way to compute the dimension of our variety.
+The computation above uses Gröbner basis methods and may take a very long time to complete as the number of CFs increases. To get the dimension of the variety defined by our parametrization without computing the kernel of the map, we may use numerical methods described in [1]. This method is specialized to our problem and is what the MATLAB output `symCF_output_matlab.m` does. One can run the MATLAB script in MATLAB (with the Symbolic Math Toolbox installed). This gives a faster way to compute the dimension of our variety.
 
 If one is interested in finding some invariants (generators of the kernel of the CF parametrizations) of the variety defined by our CF parametrizations without using a Gröbner basis approach, Cummings and Hollering have a publication on how to use the Macaulay2 package Multigraded Implicitization [2] to find graded generators of the kernel of a polynomial parametrization. The Macaulay2 file `symCF_output_im.m2`, which is obtained by setting the `multigraded=` option in the `export_symbolic_format` function to `true`, helps achieve this for the specified network. For example, this is an output from running a `symCF_output_im.m2` file in `Macaulay2` to find the degree 1 graded piece of the ideal of our CF parametrization:
 ```
