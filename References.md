@@ -1,14 +1,12 @@
-For more information on:
+References for learning more about:
 
-** NMSC **
 
-### the Network Multispecies Coalescent model (NMSC)
+> ### the Network Multispecies Coalescent model (NMSC)
 
-### Inference software using quartet concordance factors under the NMSC
+> ### Inference software that use quartet concordance factors under the NMSC
 
-### Sample papers that used symbolic quartet concordance factor formulas for proving parameter identifiability under the NMSC
+> ### Sample papers that used symbolic quartet concordance factor formulas for proving parameter identifiability under the NMSC
 
-### Computational algebra software packages
+> ### Computational algebra software packages
 
-### Using the Multi-implicitization package in Macaulay2
-
+> ### Using the Multi-implicitization package in Macaulay2
