@@ -10,3 +10,5 @@ References for learning more about:
 > ### Computational algebra software packages
 
 > ### Using the Multi-implicitization package in Macaulay2
+[XXX] Cummings, J., & Hollering, B. (2023). Computing Implicitizations of Multi-Graded Polynomial Maps. arXiv preprint arXiv:2311.07678.
+
