@@ -79,5 +79,3 @@ o9 : List
 ```
 
 ### References
-[1] Hauenstein, J. D., & Sommese, A. J. (2010). Witness sets of projections. _Applied Mathematics and Computation, 217(7)_, 3349-3354.  
-[2] Cummings, J., & Hollering, B. (2023). Computing Implicitizations of Multi-Graded Polynomial Maps. _arXiv preprint arXiv:2311.07678_.
