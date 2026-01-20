@@ -1,5 +1,7 @@
 For more information on:
 
+** NMSC **
+
 ### the Network Multispecies Coalescent model (NMSC)
 
 ### Inference software using quartet concordance factors under the NMSC
