@@ -18,7 +18,7 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35�
 
 > The MathWorks Inc. 2024. “MATLAB.” Natick, Massachusetts, United States: The MathWorks Inc. [link](https://www.mathworks.com/)
 
-> The SINGULAR Team. 2024. “SINGULAR — a Computer Algebra System for Polynomial Computations.” [link'(https://www.singular.uni-kl.de/)
+> The SINGULAR Team. 2024. “SINGULAR — a Computer Algebra System for Polynomial Computations.” [link](https://www.singular.uni-kl.de/)
 
 > J. Cummings and B. Hollering.  Computing implicitizations of multi-graded polynomial maps.
 J. Symbolic Comput. 132 (2026), Paper No. 102459, 15 pp.  [doi](https://doi.org/10.1016/j.jsc.2025.102459)
