@@ -37,5 +37,11 @@ data using composite likelihood. Systematic Biology, 74(1):53–69, 2024. [doi](
 > C. Solís-Lemus and C. Ané. Inferring phylogenetic networks with maximum pseudolikelihood
 under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016. [doi](https://doi.org/10.1371/journal.pgen.1005896)
 
+> D. Wen, Y. Yu, J. Zhu, and L. Nakhleh. 2018. “Inferring Phylogenetic Networks Using PhyloNet.” Edited by David Posada. Systematic Biology 67 (4): 735–40. [doi](https://doi.org/10.1093/sysbio/syy015)
+
+> Y. Yu and L. Nakhleh. 2015. “A Maximum Pseudo-Likelihood Approach for Phylogenetic Networks.” BMC Genomics 16 (S10). [doi](https://doi.org/10.1186/1471-2164-16-s10-s10)
+
+
+
 
 
