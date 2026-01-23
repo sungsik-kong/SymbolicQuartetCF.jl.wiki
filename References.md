@@ -25,7 +25,7 @@ J. Symbolic Comput. 132 (2026), Paper No. 102459, 15 pp.  [doi](https://doi.org/
 
 ### Inference software / methods that use quartet concordance factors, or other types of summary data, under the NMSC.  
 
-> See references below for many other citations.
+> See references in articles below for many citations missing from this list.
 
 > N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
 constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
