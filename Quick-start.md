@@ -5,11 +5,9 @@ Once you have the package installed, your input is a network in Extended Newick 
   - **Output**: Numerical or symbolic formulas to compute concordance factors (CFs) under the network multispecies coalescent for each quartet topology displayed on the network.   These formulas can also be formatted for use with mathematical software like Macaulay2, Singular, or MATLAB. 
 
 ## Main functions
-### If needed, assign arbitrary parameter values to input topology
-
+### 
 **!!!!n CHECK:  can a topological network be used as argument WITHOUT running read_top_rand()  !!!**
-
-If a topological network is the argument, then random numerical parameters can be specified.  The function `read_topology_rand()` can import an (extended) Newick string and assign randomized edge lengths and inheritance probabilities. This is especially useful when the goal is to generate symbolic formulas from an arbitrary network topology. See the example below:
+If a topological network is the input argument, then random numerical parameters can be specified using the function `read_topology_rand()`.  This function imports an (extended) Newick string and assigns randomized edge lengths and inheritance probabilities to edges. This is especially useful when the goal is to generate symbolic formulas from an arbitrary network topology. See the example below:
 ```@julia
 julia> net=read_topology_rand("(((((b,c),((d,e))#H6))#H2,#H2),(a,#H6));")
 PhyloNetworks.HybridNetwork, Rooted Network
