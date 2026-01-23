@@ -18,9 +18,13 @@ alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/
 > S. Kong, D. L. Swofford, and L. S. Kubatko. Inference of phylogenetic networks from sequence
 data using composite likelihood. Systematic Biology, 74(1):53–69, 2024. [doi](https://doi.org/10.1093/sysbio/syae054)
 
+> C. Solís-Lemus and C. Ané. Inferring phylogenetic networks with maximum pseudolikelihood
+under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016.n[doi](https://doi.org/10.1371/journal.pgen.1005896)
+
+
 ### Sample papers that used symbolic quartet concordance factor formulas for proving parameter identifiability under the NMSC
 
-> ### Computational algebra software packages
+### Computational algebra software packages
 
 ### Using the Multi-implicitization package in Macaulay2
 [XXX] Cummings, J., & Hollering, B. (2023). Computing Implicitizations of Multi-Graded Polynomial Maps. arXiv preprint arXiv:2311.07678.
