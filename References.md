@@ -14,7 +14,7 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35�
 
 ### Computational algebra software packages
 
-> Grayson, Daniel R., and Michael E. Stillman. 2024. “Macaulay2, a Software System for Research in Algebraic Geometry.” [url](http://www2.macaulay2.com)
+> Grayson, Daniel R., and Michael E. Stillman. 2024. “Macaulay2, a Software System for Research in Algebraic Geometry.” [link](http://www2.macaulay2.com)
 
 > The MathWorks Inc. 2024. “MATLAB.” Natick, Massachusetts, United States: The MathWorks Inc. [link](https://www.mathworks.com/)
 
