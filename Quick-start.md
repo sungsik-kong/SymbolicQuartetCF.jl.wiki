@@ -8,7 +8,7 @@ Once you have the package installed, your input is a network in Extended Newick 
 
 **!!!!!! CHECK:  wouldn't it be better to just call read_top_rand() if the Newick is for a top network?? !!!!!!!**
 
-**!!!!!! Add:  We need to add `using PhyloNetworks` and `using DataFrames` etc, right? !!!!!!!**
+**!!!!!!  ???:  Do we need to add `using PhyloNetworks` and `using DataFrames` etc, right? !!!!!!!**
 
 **Preliminary steps**
 
