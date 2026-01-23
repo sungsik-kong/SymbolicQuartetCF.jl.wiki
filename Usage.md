@@ -25,7 +25,7 @@ m2 < symCF_output_macaulay2.m2 > out.txt
 ```
 gives the output which, depending of argument values, might look like:
 
-**!!!!!!!!  I think we should only give two CF formulas C1 and C2 if we can.  This is a long block.  !!!!!!!!!!!**
+**!!!!!!!!  AE/IN I think we should only give two CF formulas C1 and C2 if we can.  This is a long block.  !!!!!!!!!!!**
 
 ```
 Macaulay2, version 1.25.06
