@@ -1,7 +1,11 @@
 References for learning more about:
 
 
-> ### the Network Multispecies Coalescent model (NMSC)
+> ### Network Multispecies Coalescent model (NMSC)
+
+C. Meng and L. Kubatko. Detecting hybrid speciation in the presence of incomplete lineage sorting
+using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35–45, 2009. 
+[doi](10.1016/j.tpb.2008.10.004).
 
 > ### Inference software that use quartet concordance factors under the NMSC
 
