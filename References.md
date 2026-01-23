@@ -27,10 +27,6 @@ J. Symbolic Comput. 132 (2026), Paper No. 102459, 15 pp.  [doi](https://doi.org/
 
 > See references in articles below for many citations missing from this list.
 
-> N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
-constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
-alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
-
 > S. Kong, D. L. Swofford, and L. S. Kubatko. Inference of phylogenetic networks from sequence
 data using composite likelihood. Systematic Biology, 74(1):53–69, 2024. [doi](https://doi.org/10.1093/sysbio/syae054)
 
@@ -40,6 +36,11 @@ under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016. [doi](htt
 > D. Wen, Y. Yu, J. Zhu, and L. Nakhleh. 2018. “Inferring Phylogenetic Networks Using PhyloNet.” Edited by David Posada. Systematic Biology 67 (4): 735–40. [doi](https://doi.org/10.1093/sysbio/syy015)
 
 > Y. Yu and L. Nakhleh. 2015. “A Maximum Pseudo-Likelihood Approach for Phylogenetic Networks.” BMC Genomics 16 (S10). [doi](https://doi.org/10.1186/1471-2164-16-s10-s10)
+
+> See also: N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
+constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
+alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
+
 
 
 
