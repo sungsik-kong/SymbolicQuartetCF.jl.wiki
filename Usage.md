@@ -19,7 +19,7 @@ I = ideal(
 .
 ```
 
-With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, an a terminal
+With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, in a terminal
 ```
 m2 < symCF_output_macaulay2.m2 > out.txt
 ```
