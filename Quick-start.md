@@ -8,7 +8,7 @@ Once you have the package installed, your input is a network in Extended Newick 
 
 **!!!!!! CHECK:  wouldn't it be better to just call read_top_rand() if the Newick is for a top network?? !!!!!!!**
 
-**!!!!!!  ???:  Do we need to add `using PhyloNetworks` and `using DataFrames` etc, right? !!!!!!!**
+**!!!!!! CHECK:  Do we need to add `using PhyloNetworks` and `using DataFrames` etc, or are all dependencies loaded with symCF? !!!!!!!**
 
 **Preliminary steps**
 
@@ -37,7 +37,7 @@ The function `network_expectedCF_formulas()` is the core function that produces 
 - Returns:
   - `quartet`: Array of QuartetT objects containing quartet indices, taxa, and CFs (numerical or symbolic).
   - `taxa`: Sorted list of taxon names from the network.
-  - `formula`: A two-column Dataframe where the first column is the split and the second column is the formula for the corresponding split.
+  - `formula`: A two-column DataFrame where the first column is the split and the second column is the formula for the corresponding split.
 
 Below is an example workflow.
 
