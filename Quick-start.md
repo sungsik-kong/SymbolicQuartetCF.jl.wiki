@@ -15,7 +15,7 @@ Once you have the package installed, your input is a network in Extended Newick 
 It the Newick string argument is for a topological network, then the user **must** generate random numerical parameters before computing quartet CFs.  This can be done using the function `read_topology_rand()`.  This function reads an extended Newick string  from a file and assigns random edge lengths and inheritance probabilities to edges. These branch lengths and inheritance parameters have no meaning, and will be replaced by variables when symbolic CF formulas are computed.  Alternatively, if the Newick string has numerical parameters then the `readnewick` function from PhyloNetworks reads the string to a HybridNetwork structure.  See the example below:
 ```@julia
 julia> using PhyloNetworks
-julia> using SymbolicQuartetCF
+julia> using SymbolicQuartetCF    **!!!!!! others too, right?  !!!!!!**
 julia> net=read_topology_rand("(((((b,c),((d,e))#H6))#H2,#H2),(a,#H6));")
 PhyloNetworks.HybridNetwork, Rooted Network
 14 edges
