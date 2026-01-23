@@ -8,7 +8,7 @@ Once you have the package installed, your input is a network in Extended Newick 
 ### 
 **!!!!!! CHECK:  can a topological network be used as argument WITHOUT running read_top_rand()  !!!!!!!**
 
-If a topological network is the argument, then random numerical parameters can be specified using the function `read_topology_rand()`.  This function imports an (extended) Newick string and assigns random edge lengths and inheritance probabilities to edges. This is especially useful when the goal is to generate symbolic CF formulas for an arbitrary network topology, as these parameters are symbolic. See the example below:
+If a topological network is the argument, then random numerical parameters can be specified using the function `read_topology_rand()`.  This function imports an extended Newick string and assigns random edge lengths and inheritance probabilities to edges. This is especially useful when the goal is to generate symbolic CF formulas for an arbitrary network topology, as these parameters are symbolic. See the example below:
 ```@julia
 julia> net=read_topology_rand("(((((b,c),((d,e))#H6))#H2,#H2),(a,#H6));")
 PhyloNetworks.HybridNetwork, Rooted Network
