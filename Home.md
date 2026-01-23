@@ -13,4 +13,4 @@ Read the following to learn more about the package and its uses, as well as poin
 - [List of functions](List-of-functions)
 - [References](References)
 
-_Note: This project was started during the [Algebraic Methods in Phylogenetics Workshop](https://sites.google.com/hawaii.edu/summer-workshops-at-manoa/algebra-of-phylogenetics), which was held at the University of Hawai'i at Mānoa. That explains the use of various Hawaiian terms throughout this wiki page and the software package._
+_Note: This project was started during the [Algebraic Methods in Phylogenetics Workshop](https://sites.google.com/hawaii.edu/summer-workshops-at-manoa/algebra-of-phylogenetics), which was held at the University of Hawai'i at Mānoa. That explains the use of Hawaiian terms throughout this wiki page and the software package._
