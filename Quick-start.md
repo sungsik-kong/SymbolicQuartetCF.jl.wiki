@@ -98,7 +98,7 @@ data: [0.8374135700836132, 0.08129321495819346, 0.08129321495819346]], ["a", "b"
   15 │ be|cd   ((((exp(-t_{6})*r_{1})*(r_{1}*(1…)
 ```
 
-### Visualizing topology with symbolic names
+### Visualizing the network topology with symbolic names
 Since symbolic variable names are generated internally, it is difficult to know which edge name (e.g., t_{1}) corresponds to which particular edge in the input network. By combining the function `make_edge_label` and the Julia package `PhyloPlots`, we can visualize the edge names on a topology. Setting an optional argument `showTerminalEdgeLabels=false` does not label terminal edges since they are not used for CF computation. An example workflow is demonstrated below.
 
 ```@julia
