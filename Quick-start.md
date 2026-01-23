@@ -19,7 +19,7 @@ tip labels: b, c, d, e, ...
 ```
 
 ## Formulas for expected quartet CFs
-The function `network_expectedCF_formulas()` is the core function that produces the formulas for CFs for each quartet in the input topology. There are four arguments:
+The function `network_expectedCF_formulas()` is the core function that produces all $\binom{n}{4}$ quartet CF formulas for each quartet on the n-taxon network argument. There are four arguments:
 
 - Mandatory argument
   - `network`: A phylogenetic network in PhyloNetworks.HybridNetwork format. All parameters should be specified.
