@@ -24,6 +24,9 @@ With Macaulay2 installed, the `.m2` file is easily run. This file computes the k
 m2 < symCF_output_macaulay2.m2 > out.txt
 ```
 gives the output, depending of argument values, that might look like:
+
+**!!!!!!!!  I think we should only give two CF formulas C1 and C2 if we can.  This is a long block.  !!!!!!!!!!!*
+
 ```
 Macaulay2, version 1.25.06
 Type help to see useful commands 
