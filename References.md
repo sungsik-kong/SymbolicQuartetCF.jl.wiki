@@ -23,9 +23,6 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35â
 > J. Cummings and B. Hollering.  Computing implicitizations of multi-graded polynomial maps.
 J. Symbolic Comput. 132 (2026), Paper No. 102459, 15 pp.  [doi](https://doi.org/10.1016/j.jsc.2025.102459)
 
-### Using the Multi-implicitization package in Macaulay2
-[XXX] Cummings, J., & Hollering, B. (2023). Computing Implicitizations of Multi-Graded Polynomial Maps. arXiv preprint arXiv:2311.07678.
-
 ### Inference software / methods that use quartet concordance factors, or other types of summary data, under the NMSC.  
 
 > See references below for many other citations.
