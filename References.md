@@ -16,6 +16,9 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35�
 
 > E. Allman, H. Baños, M. Garrote-Lopez, and J. Rhodes, John A.  Identifiability of level-1 species networks from gene tree quartets Bull. Math. Biol. 86 (2024), no. 9, Paper No. 110, 48 pp. [doi](https://doi.org/10.1007/s11538-024-01339-4)
 
+> N. Holtgrefe, E. S. Allman, H. Baños, L. van Iersel, V. Moulton, J. A. Rhodes, and K. Wicke. 
+Distinguishing phylogenetic level-2 networks with quartets and inter-taxon quartet distances, Bull. Math. Biol. 88 (2026), no. 2, Paper No. 26.  [doi](https://doi.org/10.1007/s11538-025-01549-4)
+
 ### Computational algebra software packages
 
 > Grayson, Daniel R., and Michael E. Stillman. 2024. “Macaulay2, a Software System for Research in Algebraic Geometry.” [link](http://www2.macaulay2.com)
