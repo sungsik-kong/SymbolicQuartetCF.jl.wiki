@@ -9,18 +9,6 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35�
 
 > J. Wakeley.  Coalescent Theory: An Introduction.  Macmillan Learning, 2016.
 
-### Inference software that use quartet concordance factors, or other types of summary data, under the NMSC
-
-> N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
-constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
-alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
-
-> S. Kong, D. L. Swofford, and L. S. Kubatko. Inference of phylogenetic networks from sequence
-data using composite likelihood. Systematic Biology, 74(1):53–69, 2024. [doi](https://doi.org/10.1093/sysbio/syae054)
-
-> C. Solís-Lemus and C. Ané. Inferring phylogenetic networks with maximum pseudolikelihood
-under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016.n[doi](https://doi.org/10.1371/journal.pgen.1005896)
-
 
 ### Sample papers that used symbolic quartet concordance factor formulas for proving parameter identifiability under the NMSC
 
@@ -34,4 +22,18 @@ under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016.n[doi](htt
 
 ### Using the Multi-implicitization package in Macaulay2
 [XXX] Cummings, J., & Hollering, B. (2023). Computing Implicitizations of Multi-Graded Polynomial Maps. arXiv preprint arXiv:2311.07678.
+
+### Inference software that use quartet concordance factors, or other types of summary data, under the NMSC
+
+> N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
+constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
+alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
+
+> S. Kong, D. L. Swofford, and L. S. Kubatko. Inference of phylogenetic networks from sequence
+data using composite likelihood. Systematic Biology, 74(1):53–69, 2024. [doi](https://doi.org/10.1093/sysbio/syae054)
+
+> C. Solís-Lemus and C. Ané. Inferring phylogenetic networks with maximum pseudolikelihood
+under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016.n[doi](https://doi.org/10.1371/journal.pgen.1005896)
+
+
 
