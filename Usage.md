@@ -1,6 +1,6 @@
 ## Reformatting the formula outputs 
 
-The dataframe containing all splits and either numerical or symbolic expressions can be reformatted for subsequent analysis using different programs. The `export_symbolic_format()` function takes the input network and the formula dataframe as input and can export them into a `csv` file or reformat them for use in `Macaulay2`, `SINGULAR`, and `Matlab`. For example,
+The DataFrame containing all splits and either numerical or symbolic expressions can be reformatted for subsequent analysis using different programs. The `export_symbolic_format()` function takes the input network and the formula DataFrame as input and can export them into a `csv` file or reformat them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`. For example,
 
 ```@julia
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, csv=false)
