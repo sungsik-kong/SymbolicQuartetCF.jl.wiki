@@ -12,6 +12,8 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35�
 
 ### Sample papers that used symbolic quartet concordance factor formulas for proving parameter identifiability under the NMSC
 
+> H. Baños.  Identifying species network features from gene tree quartets. Bull Math Biol 81:494–534, 2019.  [link](https://link.springer.com/article/10.1007/s11538-018-0485-4)
+
 ### Computational algebra software packages
 
 > Grayson, Daniel R., and Michael E. Stillman. 2024. “Macaulay2, a Software System for Research in Algebraic Geometry.” [link](http://www2.macaulay2.com)
