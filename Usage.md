@@ -1,12 +1,12 @@
 ## Reformatting the formula outputs 
 
-The DataFrame containing all splits and either numerical or symbolic expressions can be reformatted for subsequent analysis by different programs. The `export_symbolic_format()` function takes as input the HybridNetwork and the formula DataFrame, and exports them into a `csv` file or reformats them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`. For example,
+The DataFrame containing all splits and either numerical or symbolic expressions can be reformatted for subsequent analysis by different programs. The `export_symbolic_format()` function takes as input the HybridNetwork and the formula DataFrame, and exports them into a `csv` file or reformats them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`.  For example:
 
 ```@julia
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, csv=false)
 ```
 
-will create two new files in the working folder: `symCF_output_macaulay2.m2` and `symCF_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided; otherwise, it will assume the `inheritancecorrelation=0` by default. Below shows a peek of the `Macaulay2` output file:
+This command createa two files in the current working directory: `symCF_output_macaulay2.m2` and `symCF_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. Below shows a peek of the `Macaulay2` output file:
 
 ```
 R = QQ[R1,R2,X10,X11,X13,X14,X3,X6,X7,X8,X9,C_1..C_15]
