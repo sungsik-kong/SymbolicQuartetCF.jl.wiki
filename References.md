@@ -23,7 +23,9 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35�
 ### Using the Multi-implicitization package in Macaulay2
 [XXX] Cummings, J., & Hollering, B. (2023). Computing Implicitizations of Multi-Graded Polynomial Maps. arXiv preprint arXiv:2311.07678.
 
-### Inference software that use quartet concordance factors, or other types of summary data, under the NMSC
+### Inference software / methods that use quartet concordance factors, or other types of summary data, under the NMSC.  
+
+> See these references for more complete bibliographic information.
 
 > N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
 constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
@@ -33,7 +35,7 @@ alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/
 data using composite likelihood. Systematic Biology, 74(1):53–69, 2024. [doi](https://doi.org/10.1093/sysbio/syae054)
 
 > C. Solís-Lemus and C. Ané. Inferring phylogenetic networks with maximum pseudolikelihood
-under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016.n[doi](https://doi.org/10.1371/journal.pgen.1005896)
+under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016. [doi](https://doi.org/10.1371/journal.pgen.1005896)
 
 
 
