@@ -2,7 +2,7 @@ Once you have the package installed, your input is a network in Extended Newick 
 
 ## Input and output
   - **Input**: A tree/network topology (with four or more taxa) in Newick/Extended Newick format, with or without numerical parameters (edge lengths and inheritance probabilities) specified.
-  - **Output**: Numerical or symbolic formulas to compute concordance factors (CFs) under the network multispecies coalescent for each quartet topology displayed on the network.   These formulas can also be formatted for use with other mathematical tools like Macaulay2, Singular, or MATLAB. 
+  - **Output**: Numerical or symbolic formulas to compute concordance factors (CFs) under the network multispecies coalescent for each quartet topology displayed on the network.   These formulas can also be formatted for use with mathematical software like Macaulay2, Singular, or MATLAB. 
 
 ## Main functions
 ### Assign arbitrary parameter values to input topology
