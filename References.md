@@ -9,16 +9,16 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35â
 
 > J. Wakeley.  Coalescent Theory: An Introduction.  Macmillan Learning, 2016.
 
-> ### Inference software that use quartet concordance factors, or other types of summary data, under the NMSC
+### Inference software that use quartet concordance factors, or other types of summary data, under the NMSC
 
-N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
+> N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
 constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
 alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
 
-> ### Sample papers that used symbolic quartet concordance factor formulas for proving parameter identifiability under the NMSC
+### Sample papers that used symbolic quartet concordance factor formulas for proving parameter identifiability under the NMSC
 
 > ### Computational algebra software packages
 
-> ### Using the Multi-implicitization package in Macaulay2
+### Using the Multi-implicitization package in Macaulay2
 [XXX] Cummings, J., & Hollering, B. (2023). Computing Implicitizations of Multi-Graded Polynomial Maps. arXiv preprint arXiv:2311.07678.
 
