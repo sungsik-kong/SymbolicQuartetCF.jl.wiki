@@ -15,6 +15,9 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35â
 constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
 alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
 
+> S. Kong, D. L. Swofford, and L. S. Kubatko. Inference of phylogenetic networks from sequence
+data using composite likelihood. Systematic Biology, 74(1):53â€“69, 2024. [doi](https://doi.org/10.1093/sysbio/syae054)
+
 ### Sample papers that used symbolic quartet concordance factor formulas for proving parameter identifiability under the NMSC
 
 > ### Computational algebra software packages
