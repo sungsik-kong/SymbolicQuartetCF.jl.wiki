@@ -6,9 +6,9 @@ Once you have the package installed, your input is a network in Extended Newick 
 
 ## Main functions
 
-**!!!!!! CHECK:  wouldn't it be better to just call read_top_rand() if the Newick is for a top network?? !!!!!!!**
+**!!!!!! SK:   CHECK:  wouldn't it be better to just call read_top_rand() if the Newick is for a top network?? !!!!!!!**
 
-**!!!!!! CHECK:  Do we need to add `using PhyloNetworks` and `using DataFrames` etc, or are all dependencies loaded with symCF? !!!!!!!**
+**!!!!!! SK:   CHECK:  Do we need to add `using PhyloNetworks` and `using DataFrames` etc, or are all dependencies loaded with symCF? !!!!!!!**
 
 **Preliminary steps**
 
