@@ -26,6 +26,10 @@ under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016.n[doi](htt
 
 ### Computational algebra software packages
 
+> The MathWorks Inc. 2024. “MATLAB.” Natick, Massachusetts, United States: The MathWorks Inc. [link](https://www.mathworks.com/)
+
+> The SINGULAR Team. 2024. “SINGULAR — a Computer Algebra System for Polynomial Computations.” [link'(https://www.singular.uni-kl.de/)
+
 ### Using the Multi-implicitization package in Macaulay2
 [XXX] Cummings, J., & Hollering, B. (2023). Computing Implicitizations of Multi-Graded Polynomial Maps. arXiv preprint arXiv:2311.07678.
 
