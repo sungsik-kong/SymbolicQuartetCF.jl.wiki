@@ -39,12 +39,9 @@ under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016. [doi](htt
 
 > See also: 
 
-&nbsp;&nbsp;&nbsp;&nbsp; N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Reconstructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
+>> N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Reconstructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
 
-&nbsp;&nbsp;&nbsp;&nbsp; E. S. Allman, H. Baños, J. A. Rhodes, and K. Wicke. NANUQ+: A divide-and-conquer approach to network estimation. Algorithms for Molecular Biology, 20(1), 2025. [doi](https://doi.org/10.1186/s13015-025-00274-w)
-
-
-
+>> E. S. Allman, H. Baños, J. A. Rhodes, and K. Wicke. NANUQ+: A divide-and-conquer approach to network estimation. Algorithms for Molecular Biology, 20(1), 2025. [doi](https://doi.org/10.1186/s13015-025-00274-w)
 
 
 
