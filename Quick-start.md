@@ -1,7 +1,7 @@
 Once you have the package installed, your input is a network in Extended Newick format.   An easy-to-use package for drawing networks and obtaining their Newick string is [Phylosketch](https://uni-tuebingen.de/en/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/phylosketch/).
 
 ## Input and output
-  - **Input**: A tree/network topology (with four or more taxa) in Newick/extended Newick format, respectively, with or without parameters (edge lengths and inheritance probabilities) specified.
+  - **Input**: A tree/network topology (with four or more taxa) in Newick/Extended Newick format, with or without parameters (edge lengths and inheritance probabilities) specified.
   - **Output**: Numerical or symbolic formulas to compute concordance factors (CFs) under the network multispecies coalescent for each quartet topology extracted from the input. Optional transformation of those formulas is also available for interoperability with other mathematical tools like Macaulay2 or MATLAB. 
 
 ## Main functions
