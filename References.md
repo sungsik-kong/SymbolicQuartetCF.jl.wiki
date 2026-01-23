@@ -26,6 +26,8 @@ under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016.n[doi](htt
 
 ### Computational algebra software packages
 
+> Grayson, Daniel R., and Michael E. Stillman. 2024. “Macaulay2, a Software System for Research in Algebraic Geometry.” [url](http://www2.macaulay2.com)
+
 > The MathWorks Inc. 2024. “MATLAB.” Natick, Massachusetts, United States: The MathWorks Inc. [link](https://www.mathworks.com/)
 
 > The SINGULAR Team. 2024. “SINGULAR — a Computer Algebra System for Polynomial Computations.” [link'(https://www.singular.uni-kl.de/)
