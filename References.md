@@ -37,9 +37,7 @@ under incomplete lineage sorting. PLOS Genetics, 12(3):e1005896, 2016. [doi](htt
 
 > Y. Yu and L. Nakhleh. 2015. “A Maximum Pseudo-Likelihood Approach for Phylogenetic Networks.” BMC Genomics 16 (S10). [doi](https://doi.org/10.1186/1471-2164-16-s10-s10)
 
-> See also: N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
-constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
-alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
+> See also: N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Reconstructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence alignments. Molecular Biology and Evolution, 42(4), 2025. [doi](https://doi.org/10.1093/molbev/msaf067)
 
 
 
