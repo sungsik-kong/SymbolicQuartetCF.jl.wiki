@@ -25,7 +25,7 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35â
 
 ### Inference software / methods that use quartet concordance factors, or other types of summary data, under the NMSC.  
 
-> See these references for more complete bibliographic information.
+> See references below for many other citations.
 
 > N. Holtgrefe, K. T. Huber, L. van Iersel, M. Jones, S. Martin, and V. Moulton. Squirrel: Re-
 constructing semi-directed phylogenetic level-1 networks from four-leaved networks or sequence
