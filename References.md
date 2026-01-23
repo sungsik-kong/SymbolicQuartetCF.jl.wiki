@@ -5,7 +5,7 @@ References for learning more about:
 
 C. Meng and L. Kubatko. Detecting hybrid speciation in the presence of incomplete lineage sorting
 using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35–45, 2009. 
-[doi](10.1016/j.tpb.2008.10.004).
+[doi](https://doi.org/10.1016/j.tpb.2008.10.004).
 
 > ### Inference software that use quartet concordance factors under the NMSC
 
