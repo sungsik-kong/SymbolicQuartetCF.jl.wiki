@@ -55,7 +55,6 @@ o6 =  3
 Any Gröbner basis computation can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is selected.  The MATLAB script can do the dimension computation symbolically if the Symbolic Math Toolbox is installed, or numerically otherwise. 
 
 If one is interested in finding some `CF invariants`, elements of the ideal $I$ corresponding to the CF parameterized variety, without computing the full ideal, a Multigraded Implicitization Macaaulay2 package can be used to find generators of bounded degree.
-
 **!!!!!!!!!!!  Is that last sentence true? !!!!!!!!!!!!!**
 
 Setting the argument `multigraded=true` produces a Macaulay2 file with this capability. 
