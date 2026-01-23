@@ -39,7 +39,7 @@ The function `network_expectedCF_formulas()` is the core function that produces 
   - `taxa`: Sorted list of taxon names from the network.
   - `formula`: A two-column DataFrame where the first column is the split and the second column is the formula for the corresponding split.
 
-Below is an example workflow.
+Below is an example.
 
 ```@julia
 julia> quartet,taxa,df=network_expectedCF_formulas(net)
@@ -68,7 +68,7 @@ data: [0.8374135700836132, 0.08129321495819346, 0.08129321495819346]], ["a", "b"
   14 │ bd|ce   ((((exp(-0.3176448462)*0.15)*(0.…
   15 │ be|cd   ((((exp(-0.3176448462)*0.15)*(0.…)
 ```
-Note that it produces numerical equations given the parameters in the input network by default. Setting an optional argument `symbolic=true` will produce a set of symbolic equations.
+Note that this function produces numerical CF values for a metric network by default.  Setting the optional argument `symbolic=true` will produce a set of symbolic equations.
 
 ```@julia
 julia> quartet,taxa,df=network_expectedCF_formulas(net,symbolic=true)
