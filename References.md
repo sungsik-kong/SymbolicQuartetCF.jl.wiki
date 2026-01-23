@@ -23,7 +23,7 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35â
 > J. Cummings and B. Hollering.  Computing implicitizations of multi-graded polynomial maps.
 J. Symbolic Comput. 132 (2026), Paper No. 102459, 15 pp.  [doi](https://doi.org/10.1016/j.jsc.2025.102459)
 
-### Inference software / methods that use quartet concordance factors, or other types of summary data, under the NMSC.  
+### Inference software / methods that use quartet concordance factors, or other types of summary data, in a composite likelihood framework under the NMSC.  
 
 > See references in articles below for many citations missing from this list.
 
