@@ -6,7 +6,7 @@ The DataFrame containing all splits and either numerical or symbolic expressions
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, csv=false)
 ```
 
-This command createa two files in the current working directory: `symCF_output_macaulay2.m2` and `symCF_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. Below shows a peek of the `Macaulay2` output file:
+This command createa two files in the current working directory: `symCF_output_macaulay2.m2` and `symCF_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. Below is a peek of the `Macaulay2` output file:
 
 ```
 R = QQ[R1,R2,X10,X11,X13,X14,X3,X6,X7,X8,X9,C_1..C_15]
@@ -19,11 +19,11 @@ I = ideal(
 .
 ```
 
-On your terminal (if you have Macaulay2 installed), you can run the `.m2` output using a line similar to the one below. This computes the kernel $I$ of our CF parametrization and outputs the dimension of $I$ (which is the dimension of the variety defined by our CF parametrization). 
+With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $I$.   For example, an a terminal
 ```
 m2 < symCF_output_macaulay2.m2 > out.txt
 ```
-This will give the output (depending on how it was run):
+gives the output that might look like:
 ```
 Macaulay2, version 1.25.06
 Type help to see useful commands 
