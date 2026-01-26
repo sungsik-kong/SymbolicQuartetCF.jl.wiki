@@ -10,7 +10,7 @@ Once you have the package installed, your input is a network in Extended Newick 
 
 <!-- This is a comment
 **!!!!!! SK:   CHECK:  Do we need to add `using PhyloNetworks` and `using DataFrames` etc, or are all dependencies loaded with symCF? !!!!!!!**
-SK reply: Nope, all dependencies loaded with symCF!
+SK reply: All dependencies loaded with symCF!
  -->
 
 **!!!!!! SK:   Read next lines carefully.  I added this preliminary steps paragraph, AND I added "using SymbolicQuartetCF" to the example which I though made it better !!!!!!!!!**
