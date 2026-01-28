@@ -51,7 +51,6 @@ Setting the argument `multigraded=true` produces a Macaulay2 file with this capa
 For example, this is an output from running a `symCF_output_im.m2` file in `Macaulay2` to find the degree 1 graded piece of the ideal of our CF parametrization:
 ```
 o1 = MultigradedImplicitization
-o1 : Package
 o2 = R
 o2 : PolynomialRing
 o3 = S
