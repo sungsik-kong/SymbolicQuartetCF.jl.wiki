@@ -44,7 +44,7 @@ tip labels: b, c, d, e, ...
 ```
 
 ## Formulas for expected quartet CFs
-The function `network_expectedCF_formulas()` is the core function that produces all $\binom{n}{4}$ quartet CF formulas for each quartet on the n-taxon network argument. There are four arguments:
+The function `network_expectedCF_formulas()` is the core function that produces all $3\binom{n}{4}$ quartet CF formulas, three for each of the $\binom{n}{4}$ quartets in the n-taxon network argument. There are four arguments:
 
 - Mandatory argument
   - `network`: A phylogenetic network in PhyloNetworks.HybridNetwork format. All parameters should be specified.
@@ -57,7 +57,7 @@ The function `network_expectedCF_formulas()` is the core function that produces 
 - Returns:
   - `quartet`: Array of QuartetT objects containing quartet indices, taxa, and CFs (numerical or symbolic).
   - `taxa`: Sorted list of taxon names from the network.
-  - `formula`: A two-column DataFrame where the first column is the split and the second column is the formula for the corresponding split.
+  - `formula`: A two-column DataFrame where the first column is the split and the second column is the CF formula for the corresponding split.
 
 Below is an example.
 
@@ -119,7 +119,7 @@ data: [0.8578641184409515, 0.07106794077952419, 0.07106794077952419]], ["a", "b"
 ```
 
 ### Visualizing the network topology with symbolic names
-Since symbolic variable names are generated internally, it is difficult to know which edge name (e.g., t_{1}) corresponds to which particular edge in the input network. By combining the function `make_edge_label` and the Julia package `PhyloPlots`, we can visualize the edge names on a topology. Setting an optional argument `showTerminalEdgeLabels=false` does not label terminal edges since they are not used in quartet CF computations. An example workflow is demonstrated below.
+Since symbolic variable names are generated internally, it is difficult to know which edge name (e.g., t_{1}) corresponds to which particular edge in the input network. By combining the function `make_edge_label` and the Julia package `PhyloPlots`, we can visualize the edge names on a topology. Setting an optional argument `showAllEdgeLabels=false` does not label terminal edges since they are not used in quartet CF computations. An example workflow is demonstrated below.
 
 ```@julia
 julia> el=make_edge_label(net, showAllEdgeLabels=false)
