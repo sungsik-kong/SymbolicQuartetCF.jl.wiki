@@ -6,7 +6,7 @@ The `DataFrame` object containing all splits and either numerical or symbolic ex
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, singular=true, csv=false)
 ```
 
-This command creates two files in the current working directory: `symCF_output_macaulay2.m2` and `symCF_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. 
+This command creates two files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, `symCF_output_singular.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. 
 
 With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, in a terminal
 ```
