@@ -58,7 +58,7 @@ under the **network multispecies coalescent**.
 
 ## **`make_edge_label`**
     make_edge_label(net::HybridNetwork; 
-                    showTerminalEdgeLabels::Bool=false,
+                    showAllEdgeLabels::Bool=false,
                     reindex=true)
 
 Generates a dataframe mapping edge numbers to their symbolic labels.
@@ -67,7 +67,7 @@ Generates a dataframe mapping edge numbers to their symbolic labels.
 This function creates labels for the edges of a `HybridNetwork` in the format `"te"`, where `e` is a number associated this that edge.  
 By default, labels are only assigned to **non-terminal edges** (i.e., edges that do not end at leaf nodes).  
 The dataframe returned is used as input for PhyloPlots' option `edgelabel=`. 
-Setting `showTerminalEdgeLabels=true` includes labels for terminal edges as well.
+Setting `showAllEdgeLabels=true` includes labels for terminal edges as well.
 This function is only used for pretty plotting of the network with PhyloPlots.
 
 #### Mandatory Argument
