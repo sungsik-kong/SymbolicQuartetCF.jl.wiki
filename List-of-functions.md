@@ -3,7 +3,8 @@
     network_expectedCF_formulas(net::HybridNetwork;
                                 showprogressbar=false,
                                 inheritancecorrelation=0,
-                                symbolic=false)
+                                symbolic=false,
+                                reindex=true)
 
 This is the main function of **symCF**. This function iterates over *all* quartets of taxa in `net` and
 generates the symbolic and numerical formulas that compute **expected quartet concordance factors (CFs)** 
@@ -23,6 +24,8 @@ under the **network multispecies coalescent**.
 - `symbolic::Bool=false`  
   Returns numerical expressions for each CF. If `true`, returns symbolic expressions.  
 
+- `reindex::Bool=true`
+  A boolean flag (default = `true`) that reindexes the edge numbers consecutively.   
 ***
 
 ## **`export_symbolic_format`**
@@ -55,7 +58,8 @@ under the **network multispecies coalescent**.
 
 ## **`make_edge_label`**
     make_edge_label(net::HybridNetwork; 
-                    showTerminalEdgeLabels::Bool=false)
+                    showTerminalEdgeLabels::Bool=false,
+                    reindex=true)
 
 Generates a dataframe mapping edge numbers to their symbolic labels.
 
@@ -74,6 +78,8 @@ This function is only used for pretty plotting of the network with PhyloPlots.
    - `false`: Excludes terminal edges, hybrid edges with one leaf descendant, 
                 and terminal edges with parent the root.  
    - `true`: Includes all edges.  
+
+- `reindex` : A boolean flag (default = `true`) that reindexes the edge numbers consecutively.   
 
 #### Returns
 - A `DataFrame` with columns:
