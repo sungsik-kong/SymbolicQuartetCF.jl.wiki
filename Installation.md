@@ -1,4 +1,4 @@
-- Download, install, and open [`julia`](https://julialang.org). Note `SymbolicQuartetCF.jl ` (`symCF` hereafter) requires `julia` version >= 1.6. 
+- Download, install, and open [`julia`](https://julialang.org). Note `symCF` requires `julia` version >= 1.6. 
 
 - In `julia`, install `symCF` using:
 
