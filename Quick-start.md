@@ -141,6 +141,5 @@ julia> using PhyloPlots
 julia> plot(net,edgelabel=el)
 ```
 
-
-<img width="964" height="896" alt="PlotExample" src="https://github.com/user-attachments/assets/fb8ef4bd-28e0-4211-b4db-4c34ad401fa3" />
+<img width="875" height="903" alt="PlotExample" src="https://github.com/user-attachments/assets/09bcb214-d370-4d89-9769-7f5ca6957296" />
 
