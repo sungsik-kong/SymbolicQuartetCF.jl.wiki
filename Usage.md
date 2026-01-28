@@ -6,18 +6,7 @@ The `DataFrame` object containing all splits and either numerical or symbolic ex
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, csv=false)
 ```
 
-This command creates two files in the current working directory: `symCF_output_macaulay2.m2` and `symCF_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. Below is a peek of the `Macaulay2` output file:
-
-```
-R = QQ[R1,R2,X10,X11,X13,X14,X3,X6,X7,X8,X9,C_1..C_15]
-I = ideal(
-(((X3)/3)*R1+(((((X8*X3)*R2)*(R2*(1-0.0)+0.0))*(((X14*X11*X9)/3)))+((((X8*X3)*(1-R2))*R2*(1-0.0))*(((X14*X11)/3)+((X14*X11)/3)))+((((X8*X3)*(1-R2))*((1-R2)*(1-0.0)+0.0))*(((X14*X11*X10)/3))))*(1-R1))-C_1,
-(((X3)/3)*R1+(((((X8*X3)*R2)*(R2*(1-0.0)+0.0))*(((X14*X11*X9)/3)))+((((X8*X3)*(1-R2))*R2*(1-0.0))*(((X14*X11)/3)+((X14*X11)/3)))+((((X8*X3)*(1-R2))*((1-R2)*(1-0.0)+0.0))*(((X14*X11*X10)/3))))*(1-R1))-C_2,
-((1-2*(X3)/3)*R1+((1-(X8*X3))+((((X8*X3)*R2)*(R2*(1-0.0)+0.0))*((1-2*(X14*X11*X9)/3)))+((((X8*X3)*(1-R2))*R2*(1-0.0))*((1-2*(X14*X11)/3)+(1-2*(X14*X11)/3)))+((((X8*X3)*(1-R2))*((1-R2)*(1-0.0)+0.0))*((1-2*(X14*X11*X10)/3))))*(1-R1))-C_3,
-.
-.
-.
-```
+This command creates two files in the current working directory: `symCF_output_macaulay2.m2` and `symCF_output_matlab.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. 
 
 With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, in a terminal
 ```
@@ -39,8 +28,6 @@ o1 :  PolynomialRing
 i2 : I = ideal(
 (((X3)/3)*G1+(((((X8*X3)*G2)*(G2*(1-(0/1))+(0/1)))*(((X14*X11*X9)/3)))+((((X8*X3)*(1-G2))*G2*(1-(0/1)))*(((X14*X11)/3)+((X14*X11)/3)))+((((X8*X3)*(1-G2))*((1-G2)*(1-(0/1))+(0/1)))*(((X14*X11*X10)/3))))*(1-G1))-C_1,
 (((X3)/3)*G1+(((((X8*X3)*G2)*(G2*(1-(0/1))+(0/1)))*(((X14*X11*X9)/3)))+((((X8*X3)*(1-G2))*G2*(1-(0/1)))*(((X14*X11)/3)+((X14*X11)/3)))+((((X8*X3)*(1-G2))*((1-G2)*(1-(0/1))+(0/1)))*(((X14*X11*X10)/3))))*(1-G1))-C_2,
-((1-2*(X3)/3)*G1+((1-(X8*X3))+((((X8*X3)*G2)*(G2*(1-(0/1))+(0/1)))*((1-2*(X14*X11*X9)/3)))+((((X8*X3)*(1-G2))*G2*(1-(0/1)))*((1-2*(X14*X11)/3)+(1-2*(X14*X11)/3)))+((((X8*X3)*(1-G2))*((1-G2)*(1-(0/1))+(0/1)))*((1-2*(X14*X11*X10)/3))))*(1-G1))-C_3,
-(((X3)/3)*G1+(((((X8*X3)*G2)*(G2*(1-(0/1))+(0/1)))*(((X14*X11*X9)/3)))+((((X8*X3)*(1-G2))*G2*(1-(0/1)))*(((X14*X11)/3)+((X14*X11)/3)))+((((X8*X3)*(1-G2))*((1-G2)*(1-(0/1))+(0/1)))*(((X14*X11*X10)/3))))*(1-G1))-C_4,
 .
 .
 .
@@ -54,7 +41,7 @@ o6 =  3
 ```
 Any Gröbner basis computation can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is selected.  The MATLAB script can do the dimension computation symbolically if the Symbolic Math Toolbox is installed, or numerically otherwise. 
 
-If one is interested in finding some `CF invariants`, elements of the ideal $I$ corresponding to the CF parameterized variety, without computing the full ideal, a Multigraded Implicitization Macaaulay2 package can be used to find generators of bounded degree.
+If one is interested in finding some `CF invariants`, elements of the ideal $I$ corresponding to the CF parameterized variety, without computing the full ideal, a Multigraded Implicitization Macaulay2 package can be used to find generators of bounded degree.
 **!!!!!!!!!!!  AE/IN: Is that last sentence true? !!!!!!!!!!!!!**
 
 Setting the argument `multigraded=true` produces a Macaulay2 file with this capability. 
