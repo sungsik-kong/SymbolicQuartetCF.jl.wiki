@@ -32,7 +32,7 @@ PhyloNetworks.HybridNetwork, Rooted Network
 tip labels: E, D, C, A, ...
 (E:4.402,(D:3.203,((C:0.794,#H1:0.207::0.023):1.33,(A:1.001,(B:0.794)#H1:0.0::0.977):1.123):1.079):1.199);
 ```
-If the Newick string argument is for a topological network, then the user **must** generate random numerical parameters before computing quartet CFs.  This can be done using the function `read_topology_rand()`.  This function reads an extended Newick string  and assigns random edge lengths and inheritance probabilities to edges. These branch lengths and inheritance parameters have no meaning, and will be replaced by variables when symbolic CF formulas are computed.  For example:
+If the Newick string argument is for a topological network (i.e., no parameters specified), then the user **must** generate random numerical parameters before computing quartet CFs.  This can be done using the function `read_topology_rand()`.  This function reads an extended Newick string  and assigns random edge lengths and inheritance probabilities to edges. These branch lengths and inheritance parameters have no meaning, and will be replaced by variables when symbolic CF formulas are computed.  For example:
 ```@julia
 julia> using SymbolicQuartetCF    
 julia> net=read_topology_rand("(((((b,c),((d,e))#H6))#H2,#H2),(a,#H6));")
