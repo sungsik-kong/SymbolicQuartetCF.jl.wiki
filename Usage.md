@@ -49,6 +49,11 @@ Setting the argument `multigraded=true` produces a Macaulay2 file with this capa
 **!!!!!!!!! AE/IN: I think we should delete the next lines.  We want to show what our code does, not the output of running M2.  But I am not totally sure about this one.  !!!!!!!!!!!!!!!!**
 
 For example, this is an output from running a `symCF_output_im.m2` file in `Macaulay2` to find the degree 1 graded piece of the ideal of our CF parametrization:
+
+<details>
+
+<summary>Tips for collapsed sections</summary>
+
 ```
 o1 = MultigradedImplicitization
 o2 = R
@@ -73,5 +78,6 @@ o9 = {- C  + C , - C  + 2C  + C , - C  + C , - C  + C , - C  + 2C  + C , - -C  +
 o9 : List
 
 ```
+</details>
 
 ### References
