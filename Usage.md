@@ -52,7 +52,7 @@ For example, this is an output from running a `symCF_output_im.m2` file in `Maca
 
 <details>
 
-<summary>Exacmple output</summary>
+<summary>Example output</summary>
 
 ```
 o1 = MultigradedImplicitization
