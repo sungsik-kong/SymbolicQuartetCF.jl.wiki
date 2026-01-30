@@ -1,11 +1,11 @@
 ## **`network_expectedCF_formulas`**
-
-    network_expectedCF_formulas(net::HybridNetwork;
-                                showprogressbar=false,
-                                inheritancecorrelation=0,
-                                symbolic=false,
-                                reindex=true)
-
+```
+network_expectedCF_formulas(net::HybridNetwork;
+                            showprogressbar=false,
+                            inheritancecorrelation=0,
+                            symbolic=false,
+                            reindex=true)
+```
 This is the main function of **symCF**. This function iterates over *all* quartets of taxa in `net` and
 generates the symbolic and numerical formulas that compute **expected quartet concordance factors (CFs)** 
 under the **network multispecies coalescent**.
@@ -30,15 +30,15 @@ under the **network multispecies coalescent**.
 
 ## **`export_symbolic_format`**
 ```
-    export_symbolic_format(net, df;
-                            inheritancecorrelation=0.0::Float64,
-                            filename="symCF_output"::String,
-                            csv=true::Bool,
-                            macaulay2=false::Bool,
-                            matlab=false::Bool,
-                            multigraded=false::Bool,
-                            singular=false::Bool
-                            )
+export_symbolic_format(net, df;
+                       inheritancecorrelation=0.0::Float64,
+                       filename="symCF_output"::String,
+                       csv=true::Bool,
+                       macaulay2=false::Bool,
+                       matlab=false::Bool,
+                       multigraded=false::Bool,
+                       singular=false::Bool
+                       )
 ```
 #### Description
 - Print symbolic CFs to csv file. (default)
@@ -50,18 +50,19 @@ under the **network multispecies coalescent**.
 
 ## **`export_csv`**
 ``` 
-  export_csv(df; 
-             filename="symCF_output"::String)
+export_csv(df; 
+           filename="symCF_output"::String)
 ```
 #### Description
 - Print symbolic CFs to csv file. 
 ***
 
 ## **`make_edge_label`**
-    make_edge_label(net::HybridNetwork; 
-                    showAllEdgeLabels::Bool=false,
-                    reindex=true)
-
+```
+make_edge_label(net::HybridNetwork; 
+                showAllEdgeLabels::Bool=false,
+                reindex=true)
+```
 Generates a dataframe mapping edge numbers to their symbolic labels.
 
 #### Description
@@ -89,11 +90,11 @@ This function is only used for pretty plotting of the network with PhyloPlots.
 ***
 
 ## **`read_topology_rand`**
-
-    read_topology_rand(net; 
-                        scaleparameter::Float64=1.0, 
-                        decimalpoints::Integer=dpoints)
-
+```
+read_topology_rand(net; 
+                   scaleparameter::Float64=1.0, 
+                   decimalpoints::Integer=dpoints)
+```
 Assigns randomized edge lengths and inheritance probabilities to a phylogenetic network.
 
 #### Description
