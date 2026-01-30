@@ -30,7 +30,7 @@ under the **network multispecies coalescent**.
 
 ## **`export_symbolic_format`**
 
-    function export_symbolic_format(net, df;
+   export_symbolic_format(net, df;
                                     inheritancecorrelation=0.0::Float64,
                                     filename="symCF_output"::String,
                                     csv=true::Bool,
@@ -49,7 +49,7 @@ under the **network multispecies coalescent**.
 ***
 
 ## **`export_csv`**
-    function export_csv(df; 
+   export_csv(df; 
                         filename="symCF_output"::String)
 
 #### Description
