@@ -30,15 +30,15 @@ under the **network multispecies coalescent**.
 
 ## **`export_symbolic_format`**
 ```
-export_symbolic_format(net, df;
-inheritancecorrelation=0.0::Float64,
-filename="symCF_output"::String,
-csv=true::Bool,
-macaulay2=false::Bool,
-matlab=false::Bool,
-multigraded=false::Bool,
-singular=false::Bool
-)
+    export_symbolic_format(net, df;
+                            inheritancecorrelation=0.0::Float64,
+                            filename="symCF_output"::String,
+                            csv=true::Bool,
+                            macaulay2=false::Bool,
+                            matlab=false::Bool,
+                            multigraded=false::Bool,
+                            singular=false::Bool
+                            )
 ```
 #### Description
 - Print symbolic CFs to csv file. (default)
