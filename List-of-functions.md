@@ -49,8 +49,9 @@ under the **network multispecies coalescent**.
 ***
 
 ## **`export_csv`**
-   export_csv(df; 
-                        filename="symCF_output"::String)
+ 
+  export_csv(df; 
+             filename="symCF_output"::String)
 
 #### Description
 - Print symbolic CFs to csv file. 
