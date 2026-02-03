@@ -99,6 +99,7 @@ An example of the MATLAB script file `symCF_output_matlab.m` produced is as foll
 <details>
 
 <summary> An example of SMATLAB output </summary>
+
 ```
 clc
 % Declare variables
@@ -130,7 +131,7 @@ V=[G1 X1 X2 X3 C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15]
 % Compute dimension
 CoalDim(F,V)
 
-%% The function that numerically computes the dimension of the variety defined by our CF parametriztion
+%% The function that numerically computes the dimension of the variety defined by our CF parametrization
 function CoalDim(c, d)
     n_equations = length(c); % number of equations (or number of C's in the ideal)
     n_parameters = length(d) - n_equations;% number of parameters in X's and R's
@@ -143,6 +144,7 @@ function CoalDim(c, d)
     "The dimension of the variety is " + string(a - (sz(2) - double(rk)))
 end
 ```
+
 </details>
 
 If one is interested in finding some `CF invariants`, elements of the ideal $I$ corresponding to the CF parameterized variety, without computing the full ideal, a Multigraded Implicitization Macaulay2 package can be used to find generators of bounded degree.
