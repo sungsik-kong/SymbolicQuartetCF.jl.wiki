@@ -93,12 +93,62 @@ dimJ;
 
 </details>
  
-Any Gröbner basis computation can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is selected.  The MATLAB script can do the dimension computation symbolically if the Symbolic Math Toolbox is installed, or numerically otherwise. 
+Any Gröbner basis computation can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is added as an `export_symbolic_format` function option.  The MATLAB script can do the dimension computation symbolically if the Symbolic Math Toolbox is installed, or numerically otherwise.
+An example of the MATLAB script file `symCF_output_matlab.m` produced is as follows:  
+
+<details>
+
+<summary> An example of SMATLAB output </summary>
+```
+clc
+% Declare variables
+syms G1 X1 X2 X3 C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15 
+
+%%% Got "Unrecognized function or variable 'syms'" error msg? Uncomment the next line to fix it
+% restoredefaultpath
+
+% matrix of generating polynomials
+F=[(((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C1,
+(((X1)/3)*G1+((X2)/3)*(1-G1))-C2,
+((1-2*(X1)/3)*G1+((X2)/3)*(1-G1))-C3,
+(((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C4,
+(((X1)/3)*G1+((X2)/3)*(1-G1))-C5,
+((1-2*(X1)/3)*G1+((X2)/3)*(1-G1))-C6,
+((1-2*(X3)/3)*G1+(1-2*(X3*X2)/3)*(1-G1))-C7,
+(((X3)/3)*G1+((X3*X2)/3)*(1-G1))-C8,
+(((X3)/3)*G1+((X3*X2)/3)*(1-G1))-C9,
+(1-2*(X3)/3)-C10,
+((X3)/3)-C11,
+((X3)/3)-C12,
+((1-2*(X3*X1)/3)*G1+(1-2*(X3)/3)*(1-G1))-C13,
+(((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C14,
+(((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C15];
+
+% Array of all variables
+V=[G1 X1 X2 X3 C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15]
+
+% Compute dimension
+CoalDim(F,V)
+
+%% The function that numerically computes the dimension of the variety defined by our CF parametriztion
+function CoalDim(c, d)
+    n_equations = length(c); % number of equations (or number of C's in the ideal)
+    n_parameters = length(d) - n_equations;% number of parameters in X's and R's
+    a = n_parameters;
+    b = n_equations;
+    JF = jacobian(c, d);
+    B = [zeros(b,a) -eye(b)];
+    rk = rank([JF; B]); % nxn that varnish (Check)
+    sz = size([JF; B]); % The size function returns the dimensions of an array (we take the second entry)
+    "The dimension of the variety is " + string(a - (sz(2) - double(rk)))
+end
+```
+</details>
 
 If one is interested in finding some `CF invariants`, elements of the ideal $I$ corresponding to the CF parameterized variety, without computing the full ideal, a Multigraded Implicitization Macaulay2 package can be used to find generators of bounded degree.
 **!!!!!!!!!!!  AE/IN: Is that last sentence true? !!!!!!!!!!!!!**
 
-Setting the argument `multigraded=true` produces a Macaulay2 file with this capability. 
+Setting the argument `multigraded=true` produces a Macaulay2 file named `symCF_output_im.m2` with this capability. An example of the content of `symCF_output_im.m2` file for `net` is:
 
 **!!!!!!!!! AE/IN: I think we should delete the next lines.  We want to show what our code does, not the output of running M2.  But I am not totally sure about this one.  !!!!!!!!!!!!!!!!**
 
