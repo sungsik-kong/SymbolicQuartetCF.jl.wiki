@@ -8,8 +8,10 @@ julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true
 
 This command creates two files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, `symCF_output_singular.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. For the specified network `net, the Macaulay2 output file contains the following lines of code:
 <details>
+
 <summary>Example of Macaulay2 output</summary>
-```@julia
+
+```
 R = QQ[G1,X1,X2,X3,C_1..C_15]
 I = ideal((((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C_1,
 (((X1)/3)*G1+((X2)/3)*(1-G1))-C_2,
@@ -31,6 +33,7 @@ S = QQ[C_1..C_15]
 J = sub(G,S)
 dim J
 ```
+
 </details>
 
 With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, in a terminal
