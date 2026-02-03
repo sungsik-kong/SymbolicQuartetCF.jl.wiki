@@ -147,43 +147,40 @@ end
 
 </details>
 
-If one is interested in finding some `CF invariants`, elements of the ideal $I$ corresponding to the CF parameterized variety, without computing the full ideal, a Multigraded Implicitization Macaulay2 package can be used to find generators of bounded degree.
-**!!!!!!!!!!!  AE/IN: Is that last sentence true? !!!!!!!!!!!!!**
+If one is interested in finding some `CF invariants`, elements of the ideal $I$ corresponding to the CF parameterized variety, without computing the full ideal, a Multigraded Implicitization Macaulay2 package can be used to find all generators of $I$ up to a given total degree.
 
 Setting the argument `multigraded=true` produces a Macaulay2 file named `symCF_output_im.m2` with this capability. An example of the content of `symCF_output_im.m2` file for `net` is:
-
-**!!!!!!!!! AE/IN: I think we should delete the next lines.  We want to show what our code does, not the output of running M2.  But I am not totally sure about this one.  !!!!!!!!!!!!!!!!**
-
-For example, this is an output from running a `symCF_output_im.m2` file in `Macaulay2` to find the degree 1 graded piece of the ideal of our CF parametrization:
 
 <details>
 
 <summary>Example output</summary>
 
 ```
-o1 = MultigradedImplicitization
-o2 = R
-o2 : PolynomialRing
-o3 = S
-o3 : PolynomialRing
-o6 : RingMap R <-- S
-warning: computation begun over finite field. resulting polynomials may not lie in the ideal
-computing total degree: 1
-number of monomials = 16
-number of distinct multidegrees = 1
- -- .00283925s elapsed
- -- used 0.05031s (cpu); 0.0503042s (thread); 0s (gc)
-                                                                           1     1           1     1                       1     1            1    
-o9 = {- C  + C , - C  + 2C  + C , - C  + C , - C  + C , - C  + 2C  + C , - -C  + -C  + C , - -C  + -C  + C , - C  + C  , - -C  + -C  + C  , - -C  +
-         1    2     0     1    3     1    4     1    5     0     1    6    2 0   2 7    8    2 0   2 7    9     7    10    2 0   2 7    11    2 0  
-     -----------------------------------------------------------------------------------------------------------------------------------------------
-     1            1     1             1     1
-     -C  + C  , - -C  + -C   + C  , - -C  + -C   + C  }
-     2 7    12    2 0   2 13    14    2 0   2 13    15
-
-o9 : List
-
+needsPackage "MultigradedImplicitization"
+R = QQ[G1,X1,X2,X3,T]
+S = QQ[C_0..C_15]
+im = {
+(((X1)/3)*G1+(1-2*(X2)/3)*(1-G1)),
+(((X1)/3)*G1+((X2)/3)*(1-G1)),
+((1-2*(X1)/3)*G1+((X2)/3)*(1-G1)),
+(((X1)/3)*G1+(1-2*(X2)/3)*(1-G1)),
+(((X1)/3)*G1+((X2)/3)*(1-G1)),
+((1-2*(X1)/3)*G1+((X2)/3)*(1-G1)),
+((1-2*(X3)/3)*G1+(1-2*(X3*X2)/3)*(1-G1)),
+(((X3)/3)*G1+((X3*X2)/3)*(1-G1)),
+(((X3)/3)*G1+((X3*X2)/3)*(1-G1)),
+(1-2*(X3)/3),
+((X3)/3),
+((X3)/3),
+((1-2*(X3*X1)/3)*G1+(1-2*(X3)/3)*(1-G1)),
+(((X3*X1)/3)*G1+((X3)/3)*(1-G1)),
+(((X3*X1)/3)*G1+((X3)/3)*(1-G1))};
+im = {T} | apply(im, f -> f * T);
+phi = map(R, S, im)
+d=1
+I = time componentsOfKernel(d, phi)
+L = flatten values I
 ```
 </details>
 
-### References
+More details about the package, along with an explanation of additional functions, can be found on the [List of functions](List-of-functions) page of this Wiki.
