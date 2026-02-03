@@ -19,6 +19,8 @@ using gene tree incongruence: A model. Theoretical Population Biology, 75(1):35�
 > N. Holtgrefe, E. S. Allman, H. Baños, L. van Iersel, V. Moulton, J. A. Rhodes, and K. Wicke. 
 Distinguishing phylogenetic level-2 networks with quartets and inter-taxon quartet distances, Bull. Math. Biol. 88 (2026), no. 2, Paper No. 26.  [doi](https://doi.org/10.1007/s11538-025-01549-4)
 
+> G. Tiley, N. Liu, and C. Solís-Lemus. Extracting Diamonds: Identifiability of 4-Node Cycles in Level-1 Phylogenetic Networks. Evolutionary Journal of the Linnean Society (2025) 4 (1): kzaf019. [doi](https://doi.org/10.1093/evolinnean/kzaf019)
+
 ### Computational algebra software packages
 
 > Grayson, Daniel R., and Michael E. Stillman. 2024. “Macaulay2, a Software System for Research in Algebraic Geometry.” [link](http://www2.macaulay2.com)
