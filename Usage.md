@@ -1,12 +1,37 @@
 ## Reformatting the formula outputs 
 
-The `DataFrame` object containing all splits and either numerical or symbolic expressions for CFs can be reformatted for subsequent analysis by different programs. The `export_symbolic_format()` function takes as input the `HybridNetwork` and the formula `DataFrame`, and exports them into a `csv` file or reformats them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`.  For example:
+The `DataFrame` object containing all splits and either numerical or symbolic expressions for CFs can be reformatted for subsequent analysis by different programs. The `export_symbolic_format()` function takes as input the `HybridNetwork` and the formula `DataFrame`, and exports them into a `csv` file or reformats them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`.  For example, using `net` from [Quick start](Quick-start):
 
 ```@julia
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, singular=true, csv=false)
 ```
 
-This command creates two files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, `symCF_output_singular.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. 
+This command creates two files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, `symCF_output_singular.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. For the specified network `net, the Macaulay2 output file contains the following lines of code:
+<details>
+<summary>Example of Macaulay2 output</summary>
+R = QQ[G1,X1,X2,X3,C_1..C_15]
+I = ideal(
+(((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C_1,
+(((X1)/3)*G1+((X2)/3)*(1-G1))-C_2,
+((1-2*(X1)/3)*G1+((X2)/3)*(1-G1))-C_3,
+(((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C_4,
+(((X1)/3)*G1+((X2)/3)*(1-G1))-C_5,
+((1-2*(X1)/3)*G1+((X2)/3)*(1-G1))-C_6,
+((1-2*(X3)/3)*G1+(1-2*(X3*X2)/3)*(1-G1))-C_7,
+(((X3)/3)*G1+((X3*X2)/3)*(1-G1))-C_8,
+(((X3)/3)*G1+((X3*X2)/3)*(1-G1))-C_9,
+(1-2*(X3)/3)-C_10,
+((X3)/3)-C_11,
+((X3)/3)-C_12,
+((1-2*(X3*X1)/3)*G1+(1-2*(X3)/3)*(1-G1))-C_13,
+(((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C_14,
+(((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C_15);
+G = eliminate (I, {G1,X1,X2,X3})
+S = QQ[C_1..C_15]
+J = sub(G,S)
+dim J
+
+</details>
 
 With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, in a terminal
 ```
