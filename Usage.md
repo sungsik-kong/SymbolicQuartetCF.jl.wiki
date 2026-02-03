@@ -1,12 +1,12 @@
 ## Reformatting the formula outputs 
 
-The `DataFrame` object containing all splits and either numerical or symbolic expressions for CFs can be reformatted for subsequent analysis by different programs. The `export_symbolic_format()` function takes as input the `HybridNetwork` and the formula `DataFrame`, and exports them into a `csv` file or reformats them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`.  For example, using `net` from [Quick start](Quick-start):
+The `DataFrame` object containing all splits and either numerical or symbolic expressions for CFs can be reformatted for subsequent analysis by different programs. The `export_symbolic_format()` function takes as input the `HybridNetwork` and the formula `DataFrame`, and exports them into a `csv` file or reformats them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`.  For example, using the same network `net` from [Quick start](Quick-start) page, we can get the CF parametrizations symbolically:
 
 ```@julia
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, singular=true, csv=false)
 ```
 
-This command creates two files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, `symCF_output_singular.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. For the specified network `net, the Macaulay2 output file contains the following lines of code:
+This command creates two files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, `symCF_output_singular.sing`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. For the specified network `net, the Macaulay2 output file contains the following lines of code:
 <details>
 
 <summary>Example of Macaulay2 output</summary>
@@ -42,7 +42,7 @@ m2 < symCF_output_macaulay2.m2 > out.txt
 ```
 gives the output which, depending on argument values, might look like:
 
-**!!!!!!!!  AE/IN I think we should only give two CF formulas C1 and C2 if we can.  This is a long block.  !!!!!!!!!!!**
+**!!!!!!!!  AE/IN, I think we should only give two CF formulas, C1 and C2, if possible.  This is a long block.  !!!!!!!!!!!**
 
 ```
 i1 : R = QQ[G1,G2,X10,X11,X13,X14,X3,X6,X7,X8,X9,C_1..C_15]
@@ -61,6 +61,38 @@ i5 : J = sub(G,S)
 i6 : dim J
 o6 =  3
 ```
+`SINGULAR` is a popular computer algebra system that some researchers may prefer to `Macaulay2`. So the option `singular=true` generates the `symCF_output_singular.sing` file, which can be run on a SINGULAR platform. An example of lines of code contained in the SINGULAR output file is as follows:
+<details>
+
+<summary>Example of SINGULAR output</summary>
+
+```
+ring R = 0, (G1,X1,X2,X3,C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15), dp;
+ideal I = 
+(((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C1,
+(((X1)/3)*G1+((X2)/3)*(1-G1))-C2,
+((1-2*(X1)/3)*G1+((X2)/3)*(1-G1))-C3,
+(((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C4,
+(((X1)/3)*G1+((X2)/3)*(1-G1))-C5,
+((1-2*(X1)/3)*G1+((X2)/3)*(1-G1))-C6,
+((1-2*(X3)/3)*G1+(1-2*(X3*X2)/3)*(1-G1))-C7,
+(((X3)/3)*G1+((X3*X2)/3)*(1-G1))-C8,
+(((X3)/3)*G1+((X3*X2)/3)*(1-G1))-C9,
+(1-2*(X3)/3)-C10,
+((X3)/3)-C11,
+((X3)/3)-C12,
+((1-2*(X3*X1)/3)*G1+(1-2*(X3)/3)*(1-G1))-C13,
+(((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C14,
+(((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C15;
+ideal G = eliminate (I, G1*X1*X2*X3);
+ring S = 0, (C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15), dp;
+ideal J = imap(R, G);
+int dimJ = dim(J);
+dimJ;
+```
+
+</details>
+ 
 Any Gröbner basis computation can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is selected.  The MATLAB script can do the dimension computation symbolically if the Symbolic Math Toolbox is installed, or numerically otherwise. 
 
 If one is interested in finding some `CF invariants`, elements of the ideal $I$ corresponding to the CF parameterized variety, without computing the full ideal, a Multigraded Implicitization Macaulay2 package can be used to find generators of bounded degree.
