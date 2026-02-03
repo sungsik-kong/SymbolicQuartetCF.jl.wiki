@@ -98,7 +98,7 @@ An example of the MATLAB script file `symCF_output_matlab.m` produced is as foll
 
 <details>
 
-<summary> An example of MATLAB output </summary>
+<summary> Example of MATLAB output </summary>
 
 ```
 clc
@@ -153,7 +153,7 @@ Setting the argument `multigraded=true` produces a Macaulay2 file named `symCF_o
 
 <details>
 
-<summary>Example output</summary>
+<summary>Example output using the MultigradedImplicitization package</summary>
 
 ```
 needsPackage "MultigradedImplicitization"
@@ -183,4 +183,4 @@ L = flatten values I
 ```
 </details>
 
-More details about the package, along with an explanation of additional functions, can be found on the [List of functions](List-of-functions) page of this Wiki.
+More information can be found on the [List of functions](List-of-functions) page of this Wiki.
