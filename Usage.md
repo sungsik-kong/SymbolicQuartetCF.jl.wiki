@@ -36,7 +36,7 @@ dim J
 
 </details>
 
-With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, in a terminal
+With Macaulay2 installed, the `symCF_output_macaulay2.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of the variety $V(I)$.   For example, running the followingin a terminal
 ```
 m2 < symCF_output_macaulay2.m2 > out.txt
 ```
@@ -45,11 +45,6 @@ gives the output which, depending on argument values, might look like:
 **!!!!!!!!  AE/IN I think we should only give two CF formulas C1 and C2 if we can.  This is a long block.  !!!!!!!!!!!**
 
 ```
-Macaulay2, version 1.25.06
-Type help to see useful commands 
-i1 : Macaulay2, version 1.25.06
-
-Type help to see useful commands 
 i1 : R = QQ[G1,G2,X10,X11,X13,X14,X3,X6,X7,X8,X9,C_1..C_15]
 o1 =  R
 o1 :  PolynomialRing 
@@ -63,7 +58,6 @@ o2 :  Ideal of R
 i3 : G = eliminate (I, {G1,G2,X10,X11,X13,X14,X3,X6,X7,X8,X9})
 i4 : S = QQ[C_1..C_15]
 i5 : J = sub(G,S)
-o5 :  Ideal of S
 i6 : dim J
 o6 =  3
 ```
