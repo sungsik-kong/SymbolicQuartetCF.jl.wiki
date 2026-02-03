@@ -29,7 +29,8 @@ I = ideal((((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C_1,
 G = eliminate (I, {G1,X1,X2,X3})
 S = QQ[C_1..C_15]
 J = sub(G,S)
-dim J```
+dim J
+```
 </details>
 
 With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, in a terminal
