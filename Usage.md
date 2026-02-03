@@ -9,7 +9,9 @@ julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true
 This command creates two files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, `symCF_output_singular.m`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, unless its value is the default `inheritancecorrelation=0`. For the specified network `net, the Macaulay2 output file contains the following lines of code:
 <details>
 <summary>Example of Macaulay2 output</summary>
-```R = QQ[G1,X1,X2,X3,C_1..C_15]
+```@julia
+R = QQ[G1,X1,X2,X3,C_1..C_15]
+
 I = ideal((((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C_1,
 (((X1)/3)*G1+((X2)/3)*(1-G1))-C_2,
 ((1-2*(X1)/3)*G1+((X2)/3)*(1-G1))-C_3,
@@ -25,10 +27,15 @@ I = ideal((((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C_1,
 ((1-2*(X3*X1)/3)*G1+(1-2*(X3)/3)*(1-G1))-C_13,
 (((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C_14,
 (((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C_15);
+
 G = eliminate (I, {G1,X1,X2,X3})
+
 S = QQ[C_1..C_15]
+
 J = sub(G,S)
-dim J```
+
+dim J
+```
 
 </details>
 
