@@ -36,7 +36,7 @@ dim J
 
 </details>
 
-With Macaulay2 installed, the `symCF_output_macaulay2.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of the variety $V(I)$.   For example, running the followingin a terminal
+With Macaulay2 installed, the `symCF_output_macaulay2.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of the variety $V(I)$.   For example, running the following command in a terminal
 ```
 m2 < symCF_output_macaulay2.m2 > out.txt
 ```
@@ -61,7 +61,7 @@ i6 : dim J
 o6 =  3
 ```
 
-`SINGULAR` is a popular computer algebra system that some researchers may prefer to `Macaulay2`. The option `singular=true` generates the `symCF_output_singular.sing` file, which can be run on a SINGULAR platform and gives the same result as the Macaulay2 output above. An example of lines of code contained in the SINGULAR output file is as follows:
+`SINGULAR` is another computer algebra in wide-spread use.  The option `singular=true` generates the `symCF_output_singular.sing` file, which can be run on a SINGULAR platform, performing the same computations as above. An example of lines of code contained in the SINGULAR output file is as follows:
 <details>
 
 <summary>Example of SINGULAR output</summary>
