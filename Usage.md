@@ -11,7 +11,6 @@ This command creates two files in the current working directory: `symCF_output_m
 <summary>Example of Macaulay2 output</summary>
 ```@julia
 R = QQ[G1,X1,X2,X3,C_1..C_15]
-
 I = ideal((((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C_1,
 (((X1)/3)*G1+((X2)/3)*(1-G1))-C_2,
 ((1-2*(X1)/3)*G1+((X2)/3)*(1-G1))-C_3,
@@ -27,16 +26,10 @@ I = ideal((((X1)/3)*G1+(1-2*(X2)/3)*(1-G1))-C_1,
 ((1-2*(X3*X1)/3)*G1+(1-2*(X3)/3)*(1-G1))-C_13,
 (((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C_14,
 (((X3*X1)/3)*G1+((X3)/3)*(1-G1))-C_15);
-
 G = eliminate (I, {G1,X1,X2,X3})
-
 S = QQ[C_1..C_15]
-
 J = sub(G,S)
-
-dim J
-```
-
+dim J```
 </details>
 
 With Macaulay2 installed, the `.m2` file is easily run. This file computes the kernel $I$ of the CF parametrization map, and outputs the dimension of $V(I)$.   For example, in a terminal
