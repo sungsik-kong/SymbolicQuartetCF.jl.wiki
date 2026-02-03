@@ -98,7 +98,7 @@ An example of the MATLAB script file `symCF_output_matlab.m` produced is as foll
 
 <details>
 
-<summary> An example of SMATLAB output </summary>
+<summary> An example of MATLAB output </summary>
 
 ```
 clc
