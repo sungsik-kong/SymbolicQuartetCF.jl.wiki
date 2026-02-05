@@ -29,7 +29,7 @@ Distinguishing phylogenetic level-2 networks with quartets and inter-taxon quart
 
 > The SINGULAR Team. 2024. “SINGULAR — a Computer Algebra System for Polynomial Computations.” [link](https://www.singular.uni-kl.de/)
 
-> J. Cummings and B. Hollering.  Computing implicitizations of multi-graded polynomial maps.
+>>  For learning about implicitization of multi-graded maps see: J. Cummings and B. Hollering.  Computing implicitizations of multi-graded polynomial maps.
 J. Symbolic Comput. 132 (2026), Paper No. 102459, 15 pp.  [doi](https://doi.org/10.1016/j.jsc.2025.102459)
 
 ### Inference software / methods that use quartet concordance factors, or other types of summary data, in a composite likelihood framework under the NMSC.  
