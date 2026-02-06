@@ -12,11 +12,11 @@ If the Newick string represents a fully parametrized (i.e., edge lengths and inh
 ```@julia
 julia> using SymbolicQuartetCF    
 julia> net=readnewick("(e:4.402,(d:3.203,((c:0.794,#H1:0.207::0.023):1.33,((b:0.794)#H1:0.0::0.977,a:1.001):1.123):1.079):1.199);"
-PhyloNetworks.HybridNetwork, Rooted Network
-11 edges
-11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
-tip labels: E, D, C, A, ...
-(e:4.402,(d:3.203,((c:0.794,#H1:0.207::0.023):1.33,(a:1.001,(b:0.794)#H1:0.0::0.977):1.123):1.079):1.199);
+HybridNetwork, Rooted Network
+14 edges
+13 nodes: 5 tips, 2 hybrid nodes, 6 internal tree nodes.
+tip labels: b, c, d, e, ...
+(((((b:1.942,c:1.712):1.234,((d:1.223,e:1.933):1.246)#H6:1.747::0.072):1.544)#H2:1.506::0.072,#H2:1.844::0.928):1.229,(a:1.221,#H6:1.319::0.928):1.163);
 ```
 If the Newick string argument is for a topological network (i.e., no parameters specified), then the user **must** generate random numerical parameters before computing quartet CFs.  This can be done using the function `read_topology_rand()`.  This function reads an extended Newick string  and assigns random edge lengths and inheritance probabilities to edges. These branch lengths and inheritance parameters have no meaning, and will be replaced by variables when symbolic CF formulas are computed.  For example:
 ```@julia
