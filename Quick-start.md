@@ -6,26 +6,12 @@ Once you have the package installed, your input is a tree or a network in Newick
 
 ## Main functions
 
-<!-- **!!!!!! SK:   CHECK:  wouldn't it be better to just call read_top_rand() if the Newick is for a top network?? !!!!!!!** 
-SK: Add this functionality later? -->
-
-
-<!-- 
-**!!!!!! SK:   CHECK:  Do we need to add `using PhyloNetworks` and `using DataFrames` etc, or are all dependencies loaded with symCF? !!!!!!!**
-SK : All dependencies loaded with symCF!
- -->
-
-<!--
-**!!!!!! SK:   Read next lines carefully.  I added this preliminary steps paragraph, AND I added "using SymbolicQuartetCF" to the example which I though made it better !!!!!!!!!**
-SK : Looks great! Thank you! :D 
--->
-
 **Preliminary steps**
 
 If the Newick string represents a fully parametrized (i.e., edge lengths and inheritance probabilities) topology, the user can read in the topology simply using `readnewick` function from `PhyloNetworks` and proceed to get the formulas.
 ```@julia
 julia> using SymbolicQuartetCF    
-julia> net=readnewick("(e:4.402,(d:3.203,((c:0.794,#H1:0.207::0.023):1.33,(a:1.001,(b:0.794)#H1:0.0::0.977):1.123):1.079):1.199);")
+julia> net=readnewick("(e:4.402,(d:3.203,((c:0.794,#H1:0.207::0.023):1.33,((b:0.794)#H1:0.0::0.977,a:1.001):1.123):1.079):1.199);"
 PhyloNetworks.HybridNetwork, Rooted Network
 11 edges
 11 nodes: 5 tips, 1 hybrid nodes, 5 internal tree nodes.
