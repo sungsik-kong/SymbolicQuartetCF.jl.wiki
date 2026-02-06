@@ -134,3 +134,5 @@ julia> plot(ntwk,edgelabel=el)                              # plot using ntwk he
 ```
 
 <img width="828" height="849" alt="fig_ntwk_with_labels" src="https://github.com/user-attachments/assets/9e8bb940-dda4-49da-928f-272b0fe3e608" />
+
+***
