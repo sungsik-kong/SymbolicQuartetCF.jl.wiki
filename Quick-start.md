@@ -88,7 +88,7 @@ data: [0.963238679512374, 0.018380660243813046, 0.018380660243813046]], ["a", "b
   14 │ bd|ce   ((((exp(-1.0917163243)*0.6991747…
   15 │ be|cd   ((((exp(-1.0917163243)*0.6991747…)
 ```
-Note that this function produces numerical CF values for a metric network by default.  Setting the optional argument `symbolic=true` will produce a set of symbolic equations.
+Note that this function produces numerical CF values for a metric network by default.  Setting the optional argument `symbolic=true` produces the set of symbolic equations.
 
 ```@julia
 julia> quartet,taxa,df=network_expectedCF_formulas(net,symbolic=true)
