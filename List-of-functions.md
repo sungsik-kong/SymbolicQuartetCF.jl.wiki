@@ -99,7 +99,7 @@ that are suitable for testing or downstream processing, but not meant to represe
 #### Notes
 - This function will throw an error if any hybrid node does not have exactly two incoming edges.
 - The parameters generated are arbitrary placeholders and should not be interpreted as biologically realistic.
-
+***
 
 
 ## **`make_edge_label`**
