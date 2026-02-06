@@ -151,3 +151,21 @@ and terminal edges begin from the total number of edges in descending order.
 ## Returns
 - `net`: An updated `HybridNetwork` object with internal edges numbered 1, 2, etc.
 ***
+
+
+##** clean_labels **##
+```
+function clean_labels(df::DataFrame)
+```
+
+  Description
+  ≡≡≡≡≡≡≡≡≡≡≡
+
+  Strip braces and underscores from symbolic labels. Can be used in for pretty formatting of output.
+
+    •  df a DataFrame with the symbolic CFs stored in a column called CF.
+
+  Returns
+  ≡≡≡≡≡≡≡
+
+    •  df_new a new DataFrame with the new clean labels. The original df is not changed.
