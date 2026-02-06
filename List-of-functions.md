@@ -8,7 +8,7 @@ network_expectedCF_formulas(net::HybridNetwork;
 ```
 This is the main function of **symCF**. This function iterates over *all* quartets of taxa in `net` and
 generates the symbolic and numerical formulas that compute **expected quartet concordance factors (CFs)** 
-under the **network multispecies coalescent**.
+under the **Network Multispecies Coalescent model**.
 
 #### Mandatory argument
 - `net::HybridNetwork`  
@@ -44,7 +44,7 @@ export_symbolic_format(net, df;
 - Print symbolic CFs to csv file. (default)
 - Format symbolic CF formulas for use in Macaulay2, Singular, and MATLAB when 
         Booleans `macaulay2`, `matlab`, and/or `singular` are true.  When
-        `multigraded` is true,additional Macaulay2 code for implicitization 
+        `multigraded` is true, additional Macaulay2 code for implicitization 
         using the MultigradedImplicitization package in Macaulay2 is written.
 ***
 
