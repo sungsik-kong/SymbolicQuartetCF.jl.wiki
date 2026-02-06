@@ -105,7 +105,7 @@ data: [0.963238679512374, 0.018380660243813046, 0.018380660243813046]], ["a", "b
 ```
 
 ### Visualizing the network topology with symbolic names
-Since symbolic variable names are generated internally, it is difficult to know which edge name (e.g., t_{1}) corresponds to which particular edge in an input network. By combining the function `make_edge_label` and the Julia package `PhyloPlots`, we can visualize the edge names on a topology.  Setting an optional argument `showAllEdgeLabels=false` removes terminal edge labels since they are not used in quartet CF computations. 
+Since symbolic variable names are generated internally, it is difficult to know which edge name (e.g., t_{1}) corresponds to which particular edge in an input network. By combining the function `make_edge_label` and the Julia package `PhyloPlots`, we can visualize the edge name labels on a topology.  Setting an optional argument `showAllEdgeLabels=false` removes terminal edge labels since they are not used in quartet CF computations. 
 
 _**Caution:**_  Typically when a Newick string is read and a `HybridNetwork` structure `net` is created, the internal edges of `net` are not numbered 1, 2, 3, ... etc.  However, for downstream analyses using Macaulay2, Singular, or MATLAB, it is desirable to number these internal edges consecutively starting 1, 2, ... , since these edge numbers will be converted to symbolic variables `t1`, `t2`, etc. used by these software packages.  To address this, the function `reindex_edges()` returns a new HybridNetwork with its internal edges numbered 1, 2, etc., and should be executed before plotting.
 
