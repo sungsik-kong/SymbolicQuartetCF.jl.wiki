@@ -61,16 +61,17 @@ export_csv(df;
 ```
 make_edge_label(net::HybridNetwork; 
                 showAllEdgeLabels::Bool=false,
-                reindex=true)
+                reindex::Bool=true)
 ```
 Generates a dataframe mapping edge numbers to their symbolic labels.
 
 #### Description
 This function creates labels for the edges of a `HybridNetwork` in the format `"te"`, where `e` is a number associated this that edge.  
 By default, labels are only assigned to **non-terminal edges** (i.e., edges that do not end at leaf nodes).  
-The dataframe returned is used as input for PhyloPlots' option `edgelabel=`. 
+The DataFrame returned is used as input for PhyloPlots' option `edgelabel=`. 
 Setting `showAllEdgeLabels=true` includes labels for terminal edges as well.
-This function is only used for pretty plotting of the network with PhyloPlots.
+This function is only used for pretty plotting of the network with PhyloPlots
+and should be used typically after `reindex_edges()`. See below.
 
 #### Mandatory Argument
 - `net`: A `HybridNetwork` object.
