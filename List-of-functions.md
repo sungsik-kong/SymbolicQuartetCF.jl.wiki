@@ -134,3 +134,21 @@ and should be used typically after `reindex_edges()`. See below.
   - `number`: Edge numbers.
   - `label`: Corresponding symbolic labels (`"t1, γ = g1"`).
 ***
+
+
+***
+    reindex_edges(net::HybridNetwork)
+
+Re-index edge numbers. 
+
+## Description
+Internal tree edge numbers altered to begin from 1, 
+hybrid edges begin from (total number of edges - number of leaves), 
+and terminal edges begin from the total number of edges in descending order.
+
+## Arguments
+- `net`: A `HybridNetwork` object.
+
+## Returns
+- `net`: An updated `HybridNetwork` object with internal edges numbered 1, 2, etc.
+***
