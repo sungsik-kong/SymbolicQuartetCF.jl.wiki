@@ -133,5 +133,4 @@ julia> plot(ntwk,edgelabel=el)                              # plot using ntwk he
    9 │      5  t5
 ```
 
-<img width="831" height="859" alt="Screenshot 2026-01-29 at 17 52 45" src="https://github.com/user-attachments/assets/fb4ff69e-f171-443e-ac80-510ef5345c07" />
-
+<img width="828" height="849" alt="fig_ntwk_with_labels" src="https://github.com/user-attachments/assets/9e8bb940-dda4-49da-928f-272b0fe3e608" />
