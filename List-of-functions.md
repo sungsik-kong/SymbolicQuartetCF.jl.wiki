@@ -8,7 +8,7 @@ network_expectedCF_formulas(net::HybridNetwork;
 ```
 This is the main function of **symCF**. This function iterates over *all* quartets of taxa in `net` and
 generates the symbolic and numerical formulas that compute **expected quartet concordance factors (CFs)** 
-under the **Network Multispecies Coalescent model**.
+under the **Network Multispecies Coalescent** model.
 
 #### Mandatory argument
 - `net::HybridNetwork`  
