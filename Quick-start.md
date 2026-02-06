@@ -111,7 +111,7 @@ _**Caution:**_  Typically when a Newick string is read and a `HybridNetwork` str
 
 For example, the next command returns a `HybridNetwork` assigned to `ntwk`, identical to `net` but with its internal edges renumbered.  The original network `net` is not changed.
 ```@julia
-julia> ntwk = SymbolicQuartetCF.reindex_edges(net)
+julia> ntwk = reindex_edges(net)
 ```
 Now we generate a DataFrame with the (reindexed) edge label names, and then plot.  For example,
 ```@julia
