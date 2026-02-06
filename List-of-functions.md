@@ -136,8 +136,7 @@ and should be used typically after `reindex_edges()`. See below.
 ***
 
 
-***
-    reindex_edges(net::HybridNetwork)
+## **`reindex_edges(net::HybridNetwork)`** ##
 
 Re-index edge numbers. 
 
