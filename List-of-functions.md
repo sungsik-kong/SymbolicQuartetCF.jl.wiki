@@ -136,7 +136,10 @@ and should be used typically after `reindex_edges()`. See below.
 ***
 
 
-## **`reindex_edges(net::HybridNetwork)`** ##
+## **`reindex_edges(net::HybridNetwork)`**
+```
+`reindex_edges(net::HybridNetwork)`
+```
 
 Re-index edge numbers. 
 
@@ -153,7 +156,7 @@ and terminal edges begin from the total number of edges in descending order.
 ***
 
 
-##**`clean_labels` **
+## **`clean_labels`**
 ```
 function clean_labels(df::DataFrame)
 ```
