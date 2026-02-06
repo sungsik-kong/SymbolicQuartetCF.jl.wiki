@@ -143,15 +143,15 @@ and should be used typically after `reindex_edges()`. See below.
 
 Re-index edge numbers. 
 
-## Description
+#### Description
 Internal tree edge numbers altered to begin from 1, 
 hybrid edges begin from (total number of edges - number of leaves), 
 and terminal edges begin from the total number of edges in descending order.
 
-## Arguments
+#### Arguments
 - `net`: A `HybridNetwork` object.
 
-## Returns
+#### Returns
 - `net`: An updated `HybridNetwork` object with internal edges numbered 1, 2, etc.
 ***
 
