@@ -125,6 +125,10 @@ julia> el=make_edge_label(net, showAllEdgeLabels=false)
 
 julia> using PhyloPlots
 julia> plot(net,edgelabel=el)
+
+
+!!!!!! ***** look here ***** NOT QUITE WORKING RIGHT!!!!  *****
+
 ```
 
 <img width="831" height="859" alt="Screenshot 2026-01-29 at 17 52 45" src="https://github.com/user-attachments/assets/fb4ff69e-f171-443e-ac80-510ef5345c07" />
