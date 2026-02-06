@@ -137,7 +137,7 @@ julia> plot(ntwk,edgelabel=el)                              # plot using ntwk he
 
 ### Cleaning up labels ###
 
-A simple utility function `clean_labels` is included to remove underscores and braces for pretty priting of output.  For example, the code below shows the symbolic quartet CF formulas in a more readable format.
+A simple utility function `clean_labels` is included to remove underscores and braces for pretty printing of symbolic CF output.  For example, the code below shows the symbolic quartet CF formulas in a more readable format.
 ```@julia
 julia> df_clean = clean_labels(df)
 15×2 DataFrame
