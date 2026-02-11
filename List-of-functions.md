@@ -42,7 +42,7 @@ export_symbolic_format(net, df;
 ```
 #### Description
 - Print symbolic CFs to csv file. (default)
-- Format symbolic CF formulas for use in Macaulay2, Singular, and MATLAB when 
+- Format symbolic CF formulas for use in Macaulay2, Singular, and/or MATLAB when 
         Booleans `macaulay2`, `matlab`, and/or `singular` are true.  When
         `multigraded` is true, additional Macaulay2 code for implicitization 
         using the MultigradedImplicitization package in Macaulay2 is written.
@@ -111,13 +111,13 @@ make_edge_label(net::HybridNetwork;
 Generates a DataFrame mapping edge numbers to their symbolic labels.
 
 #### Description
-This function creates labels for the edges of a `HybridNetwork` in the format `"te"`, where `e` is a number 
-associated this that edge.   By default, labels are only assigned to **non-terminal edges** 
+This function creates a label for each edge of a `HybridNetwork` in the format `"te"`, where `e` is a number 
+associated with the edge.   By default, labels are only assigned to **non-terminal edges** 
 (i.e., edges that do not end at leaf nodes).  
 The DataFrame returned is used as input for PhyloPlots' option `edgelabel=`. 
 Setting `showAllEdgeLabels=true` includes labels for terminal edges as well.
 This function is only used for pretty plotting of the network with PhyloPlots
-and should be used typically after `reindex_edges()`. See below.
+and should be used typically after `reindex_edges()` (see below).
 
 #### Mandatory Argument
 - `net`: A `HybridNetwork` object.
@@ -139,7 +139,7 @@ and should be used typically after `reindex_edges()`. See below.
 
 ## **`reindex_edges`**
 ```
-`reindex_edges(net::HybridNetwork)`
+reindex_edges(net::HybridNetwork)
 ```
 
 Re-index edge numbers. 
@@ -159,7 +159,7 @@ and terminal edges begin from the total number of edges in descending order.
 
 ## **`clean_labels`**
 ```
-function clean_labels(df::DataFrame)
+clean_labels(df::DataFrame)
 ```
 
 #### Description
