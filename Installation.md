@@ -3,7 +3,7 @@
 - In `julia`, install `symCF` using:
 
 ```
-julia> using Pkg; Pkg.add("SymbolicQuartetCF.jl")
+julia> using Pkg; Pkg.add("SymbolicQuartetCF")
 ```
 
 To make sure the package is installed correctly, try the following:
