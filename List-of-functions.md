@@ -139,7 +139,7 @@ associated with the edge.   By default, labels are only assigned to **non-termin
 The DataFrame returned is used as input for PhyloPlots' option `edgelabel=`. 
 Setting `showAllEdgeLabels=true` includes labels for terminal edges as well.
 This function is only used for pretty plotting of the network with PhyloPlots
-and should be used typically after `reindex_edges()` (see below).
+and should be used typically after `reindex_edges()` (see above).
 
 #### Mandatory Argument
 - `net`: A `HybridNetwork` object.
