@@ -12,7 +12,7 @@ under the **Network Multispecies Coalescent** model.
 
 #### Mandatory argument
 - `net::HybridNetwork`  
-  A rooted/unrooted phylogenetic network (parsed in *HybridNetwork* object) with all parameters (edge lengths and inheritance probabilities).
+  A rooted/unrooted phylogenetic network (parsed in *HybridNetwork* object) with all numerical parameters ---edge lengths and inheritance probabilities--- specified.
 
 #### Keyword Arguments
 - `showprogressbar::Bool=false`  
@@ -65,6 +65,8 @@ read_topology_rand(net;
                    decimalpoints::Integer=dpoints)
 ```
 Assigns randomized edge lengths and inheritance probabilities to a phylogenetic network.
+This function must be called before `network_expectedCF_formulas()` if the user desires
+symbolic quartet CF formulas for topological network.
 
 #### Description
 The input can be provided either as:
@@ -102,6 +104,26 @@ that are suitable for testing or downstream processing, but not meant to represe
 ***
 
 
+## **`reindex_edges`**
+```
+reindex_edges(net::HybridNetwork)
+```
+
+Re-index edge numbers of a `HybridNetwork`.  Useful for plotting the network
+and/or for symbolic output.
+
+#### Description
+Internal tree edge numbers altered to begin from 1, 
+hybrid edges begin from (total number of edges - number of leaves), 
+and terminal edges begin from the total number of edges in descending order.
+
+#### Arguments
+- `net`: A `HybridNetwork` object.
+
+#### Returns
+- `net`: An updated `HybridNetwork` object with internal edges numbered 1, 2, etc.
+***
+
 ## **`make_edge_label`**
 ```
 make_edge_label(net::HybridNetwork; 
@@ -135,27 +157,6 @@ and should be used typically after `reindex_edges()` (see below).
   - `number`: Edge numbers.
   - `label`: Corresponding symbolic labels (`"t1, γ = g1"`).
 ***
-
-
-## **`reindex_edges`**
-```
-reindex_edges(net::HybridNetwork)
-```
-
-Re-index edge numbers. 
-
-#### Description
-Internal tree edge numbers altered to begin from 1, 
-hybrid edges begin from (total number of edges - number of leaves), 
-and terminal edges begin from the total number of edges in descending order.
-
-#### Arguments
-- `net`: A `HybridNetwork` object.
-
-#### Returns
-- `net`: An updated `HybridNetwork` object with internal edges numbered 1, 2, etc.
-***
-
 
 ## **`clean_labels`**
 ```
