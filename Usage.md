@@ -42,7 +42,9 @@ m2 < symCF_output_macaulay2.m2 > out.txt
 ```
 gives the output which, depending on argument values, might look like:
 
+<details>
 
+<summary>Output from running Macaulay2 file</summary>
 ```
 i1 : R = QQ[G1,G2,X10,X11,X13,X14,X3,X6,X7,X8,X9,C_1..C_15]
 o1 =  R
@@ -60,6 +62,7 @@ i5 : J = sub(G,S)
 i6 : dim J
 o6 =  3
 ```
+</details>
 
 `SINGULAR` is another computer algebra system in wide-spread use.  The option `singular=true` generates the `symCF_output.sing` file, which can be run in a SINGULAR platform, performing the same computations as above.  Example code in the SINGULAR output file is:
 <details>
