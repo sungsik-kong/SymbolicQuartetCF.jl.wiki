@@ -1,12 +1,12 @@
 ## Reformatting the formula outputs 
 
-The `DataFrame` object containing all splits and either numerical or symbolic expressions for CFs can be reformatted for subsequent analysis by different programs.  The `export_symbolic_format()` function takes as input the `HybridNetwork` and the formula `DataFrame`, and exports them to a CSV file or reformats them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`.  For example, using the same network `net` from the [Quick start](Quick-start) page, we can get the CF parametrizations symbolically:
+The `DataFrame` object containing all quartet splits and either numerical or symbolic expressions for quartet CFs can be reformatted for subsequent analysis by different programs.  The `export_symbolic_format()` function takes as input the `HybridNetwork` and the formula `DataFrame`, and exports them to a CSV file or reformats them for use in `Macaulay2`, `SINGULAR`, and/or `MATLAB`.  For example, using the example network `net` and DataFrame `df` from the [Quick start](Quick-start) page, we can get the CF parametrizations symbolically:
 
 ```@julia
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, singular=true, csv=false)
 ```
 
-This command creates three files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, and `symCF_output_singular.sing`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, if its value differs from the default `inheritancecorrelation=0`. For the specified example network `net`, the Macaulay2 output file contains the following lines of code:
+This command creates three files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, and `symCF_output_singular.sing`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, if its value differs from the default `inheritancecorrelation=0`. For the example network `net` and DataFrame `df`, the Macaulay2 output file contains the following lines of code:
 <details>
 
 <summary>Example of Macaulay2 output</summary>
