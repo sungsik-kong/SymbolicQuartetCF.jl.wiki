@@ -6,7 +6,7 @@ The `DataFrame` object containing all quartet splits and either numerical or sym
 julia> export_symbolic_format(net,df, inheritancecorrelation=0.0, macaulay2=true, multigraded=false, matlab=true, singular=true, csv=false)
 ```
 
-This command creates three files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, and `symCF_output_singular.sing`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, if its value differs from the default `inheritancecorrelation=0`. For the example network `net` and DataFrame `df`, the Macaulay2 output file contains the following lines of code:
+This command creates three files in the current working directory: `symCF_output_macaulay2.m2`, `symCF_output_matlab.m`, and `symCF_output.sing`. Note that the `inheritancecorrelation` used in forming the symbolic equations must be provided, if its value differs from the default `inheritancecorrelation=0`. For the example network `net` and DataFrame `df`, the Macaulay2 output file contains the following lines of code:
 <details>
 
 <summary>Example of Macaulay2 output</summary>
@@ -61,7 +61,7 @@ i6 : dim J
 o6 =  3
 ```
 
-`SINGULAR` is another computer algebra system in wide-spread use.  The option `singular=true` generates the `symCF_output_singular.sing` file, which can be run in a SINGULAR platform, performing the same computations as above.  Example code in the SINGULAR output file is:
+`SINGULAR` is another computer algebra system in wide-spread use.  The option `singular=true` generates the `symCF_output.sing` file, which can be run in a SINGULAR platform, performing the same computations as above.  Example code in the SINGULAR output file is:
 <details>
 
 <summary>Example of SINGULAR output</summary>
