@@ -66,7 +66,7 @@ read_topology_rand(net;
 ```
 Assigns randomized edge lengths and inheritance probabilities to a phylogenetic network.
 This function must be called before `network_expectedCF_formulas()` if the user desires
-symbolic quartet CF formulas for topological network.
+symbolic quartet CF formulas for a topological network.
 
 #### Description
 The input can be provided either as:
