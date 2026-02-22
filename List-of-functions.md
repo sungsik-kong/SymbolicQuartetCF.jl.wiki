@@ -164,7 +164,7 @@ clean_labels(df::DataFrame)
 ```
 
 #### Description
-Strip braces and underscores from symbolic labels. Can be used in for pretty formatting of output.
+Strip braces and underscores from symbolic labels. Can be used for pretty formatting of output.
 
 #### Arguments
 - `df` a `DataFrame` with the symbolic CFs stored in a column called CF.
