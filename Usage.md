@@ -97,7 +97,7 @@ dimJ;
 
 </details>
  
-Any Gröbner basis computation can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is added to the `export_symbolic_format` function.  The MATLAB script can do the dimension computation symbolically if the Symbolic Math Toolbox is installed, or numerically if not.
+Any Gröbner basis computation can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is set in `export_symbolic_format[]`.  The MATLAB script can compute the dimension symbolically if the Symbolic Math Toolbox is installed, or numerically if not.
 An example of the MATLAB script file `symCF_output_matlab.m` produced is as follows:  
 
 <details>
