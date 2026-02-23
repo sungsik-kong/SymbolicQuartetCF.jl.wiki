@@ -21,12 +21,12 @@ tip labels: b, c, d, e, ...
 If the Newick string argument is for a topological network (i.e., no numerical parameters specified), then the user **must** generate random numerical parameters before computing quartet CFs.  This can be done using the function `read_topology_rand()`.  This function reads an extended Newick string and assigns random edge lengths and inheritance probabilities to edges. These branch lengths and inheritance parameters have no meaning, and will be replaced by variables when symbolic CF formulas are computed.  For example:
 ```@julia
 julia> using SymbolicQuartetCF    
-julia> net=read_topology_rand("(((((b,c),#H6))#H2,#H2),(((d,e))#H6,a));")
+julia> net=read_topology_rand("(((((b,c),((d,e))#H6))#H2,#H2),(#H6,a));")
 PhyloNetworks.HybridNetwork, Rooted Network
 14 edges
 13 nodes: 5 tips, 2 hybrid nodes, 6 internal tree nodes.
 tip labels: b, c, d, e, ...
-(((((b:1.926,c:1.122):1.355,#H6:1.367::0.386):1.662)#H2:1.05::0.386,#H2:1.859::0.614):1.025,(((d:1.308,e:1.363):1.65)#H6:1.918::0.614,a:1.481):1.556);
+(((((b:1.847,c:1.694):1.139,((d:1.849,e:1.583):1.092)#H6:1.666::0.699):1.433)#H2:1.603::0.699,#H2:1.871::0.301):1.323,(a:1.502,#H6:1.774::0.301):1.589);
 ```
 
 ## Formulas for expected quartet CFs
