@@ -11,12 +11,12 @@ Once you have the package installed, your input is a tree or a network in Newick
 If the Newick string represents a metric network (that is, with all edge lengths and inheritance probabilities specified), the user can read in the network string using the `readnewick` function from `PhyloNetworks` and proceed directly to computing quartet CF formulas.
 ```@julia
 julia> using SymbolicQuartetCF    
-julia> net=readnewick("(((((b:1.942,c:1.712):1.234,((d:1.223,e:1.933):1.246)#H6:1.747::0.072):1.544)#H2:1.506::0.072,#H2:1.844::0.928):1.229,(a:1.221,#H6:1.319::0.928):1.163);")
+julia> net=readnewick("(((((b:1.942,c:1.712):1.234,#H6:1.747::0.072):1.544)#H2:1.844::0.928,#H2:1.506::0.072):1.229,(((d:1.223,e:1.933):1.246)#H6:1.319::0.928,a:1.221):1.163);")
 PhyloNetworks.HybridNetwork, Rooted Network
 14 edges
 13 nodes: 5 tips, 2 hybrid nodes, 6 internal tree nodes.
 tip labels: b, c, d, e, ...
-(((((b:1.942,c:1.712):1.234,((d:1.223,e:1.933):1.246)#H6:1.747::0.072):1.544)#H2:1.506::0.072,#H2:1.844::0.928):1.229,(a:1.221,#H6:1.319::0.928):1.163);
+(((((b:1.942,c:1.712):1.234,#H6:1.747::0.072):1.544)#H2:1.844::0.928,#H2:1.506::0.072):1.229,(((d:1.223,e:1.933):1.246)#H6:1.319::0.928,a:1.221):1.163);
 ```
 If the Newick string argument is for a topological network (i.e., no numerical parameters specified), then the user **must** generate random numerical parameters before computing quartet CFs.  This can be done using the function `read_topology_rand()`.  This function reads an extended Newick string and assigns random edge lengths and inheritance probabilities to edges. These branch lengths and inheritance parameters have no meaning, and will be replaced by variables when symbolic CF formulas are computed.  For example:
 ```@julia
