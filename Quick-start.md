@@ -117,7 +117,6 @@ Now we generate a DataFrame with the (reindexed) edge label names, and then plot
 ```@julia
 julia> using PhyloPlots
 julia> el=make_edge_label(ntwk, showAllEdgeLabels=false)    # using ntwk here
-julia> plot(ntwk,edgelabel=el)                              # plot using ntwk here
 9×2 DataFrame
  Row │ number  label
      │ Int64   String
@@ -131,6 +130,8 @@ julia> plot(ntwk,edgelabel=el)                              # plot using ntwk he
    7 │      4  t4
    8 │      6  t6, 1-γ = 1 - g1
    9 │      5  t5
+
+julia> plot(ntwk,edgelabel=el)                              # plot using ntwk here
 ```
 
 <img width="500" alt="fig_ntwk_with_labels" src="https://github.com/user-attachments/assets/9e8bb940-dda4-49da-928f-272b0fe3e608" />
