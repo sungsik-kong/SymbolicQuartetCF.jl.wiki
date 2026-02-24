@@ -46,6 +46,7 @@ gives the output which, depending on argument values, might look like:
 <details>
 
 <summary>Output from running Macaulay2 file</summary>
+
 ```
 i1 : R = QQ[G1,G2,X1,X2,X3,X4,X5,X6,X7,X8,X9,C_1..C_15]
 o1 =  R
@@ -64,7 +65,7 @@ o6 =  3
 ```
 </details>
 
-`SINGULAR` is another computer algebra system in wide-spread use.  The option `singular=true` generates the `symCF_output.sing` file, which can be run in a SINGULAR platform, performing the same computations as above.  Example code in the SINGULAR output file is:
+`SINGULAR` is another widely used computer algebra system.  The option `singular=true` generates the `symCF_output.sing` file, which can be run on a SINGULAR platform to perform the same computations as above.  Example code in the SINGULAR output file is:
 <details>
 
 <summary>Example of SINGULAR output</summary>
@@ -96,7 +97,7 @@ dimJ;
 
 </details>
  
-Any Gröbner basis computation can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is set in `export_symbolic_format()`.  The MATLAB script can compute the dimension symbolically if the Symbolic Math Toolbox is installed, or numerically if not.
+Many Gröbner basis computations can be time-consuming and may not terminate. To get a (lower bound on the) dimension of the variety defined by the CF parametrization map, one can instead compute the rank of the Jacobian of the parameterization map at a general point.  A MATLAB script file `symCF_output_matlab.m` to compute this is created when the argument `matlab=true` is set in `export_symbolic_format()`.  The MATLAB script can compute the dimension symbolically if the Symbolic Math Toolbox is installed.
 An example of the MATLAB script file `symCF_output_matlab.m` produced is:  
 
 <details>
