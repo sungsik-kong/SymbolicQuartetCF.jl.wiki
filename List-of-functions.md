@@ -127,8 +127,8 @@ and terminal edges begin from the total number of edges in descending order.
 ## **`make_edge_label`**
 ```
 make_edge_label(net::HybridNetwork; 
-                showAllEdgeLabels::Bool=false,
-                reindex::Bool=true)
+                showAllEdgeLabels::Bool=false
+                )
 ```
 Generates a DataFrame mapping edge numbers to their symbolic labels.
 
@@ -149,8 +149,6 @@ and should be used typically after `reindex_edges()` (see above).
    - `false`: Excludes terminal edges, hybrid edges with one leaf descendant, and
               edges incident to the root if one of these edges is terminal.
    - `true`: Includes all edges.  
-
-- `reindex` : A boolean flag (default = `true`) that reindexes the edge numbers consecutively.   
 
 #### Returns
 - A `DataFrame` with columns:
