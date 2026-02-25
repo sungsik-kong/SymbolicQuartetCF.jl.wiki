@@ -127,8 +127,7 @@ and terminal edges begin from the total number of edges in descending order.
 ## **`make_edge_label`**
 ```
 make_edge_label(net::HybridNetwork; 
-                showAllEdgeLabels::Bool=false
-                )
+                showAllEdgeLabels::Bool=false)
 ```
 Generates a DataFrame mapping edge numbers to their symbolic labels.
 
